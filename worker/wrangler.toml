@@ -1,0 +1,14 @@
+name = "pc-review-api"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pc-review-db"
+database_id = "REPLACE_WITH_DATABASE_ID"
+
+# Секреты задаются командами:
+#   npx wrangler secret put VK_ACCESS_TOKEN
+#   npx wrangler secret put ADMIN_VK_ID
+#   npx wrangler secret put ADMIN_SECRET
+#   npx wrangler secret put VISITOR_SALT

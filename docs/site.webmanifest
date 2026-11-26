@@ -1,0 +1,22 @@
+{
+  "name": "PC review — сборка ПК",
+  "short_name": "PC review",
+  "description": "Игровые и рабочие ПК под ключ в Алексеевке. Подбор, сборка, тесты и гарантия 12 месяцев.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07080b",
+  "theme_color": "#07080b",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "assets/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "any"
+    }
+  ]
+}

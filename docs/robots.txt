@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://dantakivanovic-cmyk.github.io/pc-review-site/sitemap.xml
