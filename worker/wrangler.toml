@@ -5,7 +5,7 @@ compatibility_date = "2026-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "pc-review-db"
-database_id = "REPLACE_WITH_DATABASE_ID"
+database_id = "9fe4acaa-411b-4fe4-8ff1-88d46d95b74a"
 
 # Секреты задаются командами:
 #   npx wrangler secret put VK_ACCESS_TOKEN

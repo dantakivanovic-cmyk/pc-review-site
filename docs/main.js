@@ -11,8 +11,36 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const apiMeta = $('meta[name="api-base"]');
   const API_BASE = (apiMeta ? apiMeta.content : "").replace(/\/+$/, "");
-  const api = (path) => `${API_BASE}${path}`;
+  const isRelay = /script\.google\.com\/macros\/s\//.test(API_BASE);
+  const api = (path, params) => {
+    const query = new URLSearchParams();
+    if (isRelay) query.set("path", path);
+    if (params) {
+      Object.entries(params).forEach(([key, value]) => {
+        if (value != null && value !== "") query.set(key, value);
+      });
+    }
+    const qs = query.toString();
+    if (isRelay) return `${API_BASE}?${qs}`;
+    return `${API_BASE}${path}${qs ? `?${qs}` : ""}`;
+  };
   const hasApi = Boolean(API_BASE);
+
+  const CLIENT_ID_KEY = "pc-review-client-id";
+  const getClientId = () => {
+    try {
+      let id = localStorage.getItem(CLIENT_ID_KEY);
+      if (!id) {
+        id = window.crypto?.randomUUID
+          ? window.crypto.randomUUID()
+          : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+        localStorage.setItem(CLIENT_ID_KEY, id);
+      }
+      return id;
+    } catch {
+      return "";
+    }
+  };
 
   const offlineMessage = `Онлайн-заявка временно недоступна. Позвоните нам:
     <a href="tel:+79524307976">+7 (952) 430-79-76</a> или напишите в Telegram.
@@ -294,14 +322,31 @@
       try {
         const response = await fetch(api("/api/submit-order"), {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ name, phone, email, build, budget, message, company, agreement: true }),
+          headers: {
+            "Content-Type": isRelay ? "text/plain;charset=utf-8" : "application/json",
+          },
+          body: JSON.stringify({
+            name,
+            phone,
+            email,
+            build,
+            budget,
+            message,
+            company,
+            agreement: true,
+            clientId: getClientId(),
+            clientUa: navigator.userAgent,
+          }),
         });
 
         const result = await response.json().catch(() => ({}));
 
+        if (result.error) {
+          throw new Error(result.error);
+        }
+
         if (!response.ok || !result.success) {
-          throw new Error(result.error || "Сервер не принял заявку");
+          throw new Error("Сервер не принял заявку");
         }
 
         form.reset();
@@ -334,8 +379,12 @@
 
     (async () => {
       try {
-        await fetch(api("/api/visitors/register"), {
+        await fetch(api("/api/visitors/register", { clientId: getClientId(), clientUa: navigator.userAgent }), {
           method: "POST",
+          headers: {
+            "Content-Type": isRelay ? "text/plain;charset=utf-8" : "application/json",
+          },
+          body: "{}",
           signal: controller.signal,
         });
 

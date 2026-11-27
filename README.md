@@ -4,7 +4,8 @@
 
 - **Сайт** — статика в `docs/`, публикуется на GitHub Pages.
 - **API** — Cloudflare Worker + база D1 в `worker/`.
-- **Заявки** сохраняются в базе и дублируются уведомлением во ВКонтакте.
+- **Релей** — Google Apps Script в `relay/`: `*.workers.dev` из России блокируется, поэтому сайт обращается к Apps Script, а он — к Worker.
+- **Заявки** сохраняются в D1 и дублируются письмом на `pc-review@gmail.com`. Уведомления во ВКонтакте включаются отдельно, после выпуска нового токена.
 
 ## Структура
 
@@ -28,6 +29,9 @@ PC-review-site/
 │  ├─ schema.sql            Таблицы D1
 │  ├─ wrangler.toml
 │  └─ package.json
+├─ relay/                   ← прокси Apps Script
+│  ├─ Code.gs
+│  └─ README.md
 ├─ preview.ps1              Локальный предпросмотр без Node.js
 ├─ .gitignore
 └─ README.md
@@ -39,7 +43,7 @@ PC-review-site/
 powershell -ExecutionPolicy Bypass -File .\preview.ps1
 ```
 
-Откроется `http://localhost:8787/`. Пока в `docs/*.html` не указан адрес API, форма покажет запасной вариант — звонок или Telegram. Это нормально для просмотра вёрстки.
+Откроется `http://localhost:8787/`. Адрес API уже прописан в `docs/*.html`, поэтому локальный предпросмотр будет отправлять реальные заявки в рабочую базу. Для вёрстки без отправки временно очистите `<meta name="api-base">`.
 
 ## Публикация сайта (GitHub Pages)
 
@@ -91,23 +95,29 @@ npx wrangler secret put VISITOR_SALT
 npx wrangler deploy
 ```
 
+### Релей Google Apps Script
+
+`*.workers.dev` из России блокируется на TLS, поэтому сайт не обращается к Worker напрямую. Запросы идут через веб-приложение Apps Script (`relay/Code.gs`), которое проксирует только четыре публичных пути и отправляет письмо о новой заявке.
+
+Адрес релея (он же `api-base` сайта):
+
+```
+https://script.google.com/macros/s/AKfycbyKYaZCLdtqgrqIKKzS6yvMhOFNTx0RvOKG7ffGXxzPh8jz-xoDkaWUHQ3vFncXr6fl/exec
+```
+
+Релей уже развёрнут. При изменении кода обновите развёртывание по инструкции в `relay/README.md` — URL при этом сохранится.
+
 ### Подключение сайта к API
 
-В `docs/index.html`, `docs/katalog.html`, `docs/kontakti.html` замените:
+В `docs/index.html`, `docs/katalog.html`, `docs/kontakti.html` уже указан адрес релея:
 
 ```html
-<meta name="api-base" content="">
+<meta name="api-base" content="https://script.google.com/macros/s/AKfycby.../exec">
 ```
 
-на адрес воркера:
+Если адрес изменится, замените `content` у `<meta name="api-base">`. `docs/main.js` сам добавляет `?path=...` для релея, поэтому форма и счётчик работают без других правок.
 
-```html
-<meta name="api-base" content="https://pc-review-api.<ваш-поддомен>.workers.dev">
-```
-
-После этого форма начнёт отправлять заявки, а счётчик — показывать посещения.
-
-Если сайт переедет на свой домен, добавьте его в `ALLOWED_ORIGINS` в начале `worker/index.js` и задеплойте воркер заново.
+Если сайт переедет на свой домен, добавьте его в `ALLOWED_ORIGINS` в начале `worker/index.js`, поменяйте `SITE_ORIGIN` в `relay/Code.gs` и задеплойте оба сервиса заново.
 
 ## API
 
@@ -115,16 +125,19 @@ npx wrangler deploy
 |---|---|---|
 | `GET` | `/api/health` | Проверка воркера и базы |
 | `POST` | `/api/submit-order` | Заявка: имя, телефон, email, сборка, бюджет, сообщение |
-| `GET` | `/api/orders` | Последние 200 заявок, заголовок `X-Admin-Secret` |
+| `GET` | `/api/orders` | Последние 200 заявок, заголовок `X-Admin-Secret` (только напрямую в Worker) |
 | `POST` | `/api/visitors/register` | Обезличенный учёт визита |
 | `GET` | `/api/visitors/today` | Уникальные посетители за сегодня |
 
-Заявка сначала сохраняется в D1 и только потом отправляется во ВКонтакте: если VK недоступен, обращение не теряется.
+Через релей путь передаётся параметром, например `GET <relay>?path=/api/health`.
+Админский `/api/orders` в релее намеренно не разрешён.
+
+Заявка сначала сохраняется в D1 и только потом отправляется во ВКонтакте и письмом: если внешний канал недоступен, обращение не теряется.
 
 ### Посмотреть заявки
 
 ```bash
-curl -H "X-Admin-Secret: ВАШ_СЕКРЕТ" https://pc-review-api.<поддомен>.workers.dev/api/orders
+curl -H "X-Admin-Secret: ВАШ_СЕКРЕТ" https://pc-review-api.pcreview.workers.dev/api/orders
 ```
 
 ## Безопасность
@@ -133,8 +146,9 @@ curl -H "X-Admin-Secret: ВАШ_СЕКРЕТ" https://pc-review-api.<поддо�
 - Секреты хранятся только в Cloudflare (Variables and Secrets), не в коде и не в git.
 - `ADMIN_SECRET` и `VISITOR_SALT` — случайные строки минимум 32 символа.
 - В CORS разрешены только GitHub Pages и localhost.
-- На форме есть honeypot и ограничение частоты заявок (5 в час с одного адреса).
-- IP-адреса не хранятся: только SHA-256 хеш с солью.
+- Релей публичный, но принимает только четыре пути из `ALLOWED_PATHS`; админский список заявок через него недоступен.
+- На форме есть honeypot и ограничение частоты заявок (5 в час на анонимный ID браузера).
+- IP-адреса не хранятся: только SHA-256 хеш с солью. За релеем IP общий (Google), поэтому счётчик опирается на анонимный `clientId` в `localStorage`.
 
 ## Что заменить перед публикацией
 
@@ -142,5 +156,5 @@ curl -H "X-Admin-Secret: ВАШ_СЕКРЕТ" https://pc-review-api.<поддо�
 - [ ] **Реквизиты оператора** в `docs/privacy.html` (ИП/ООО, ИНН), если есть.
 - [ ] **Домен** в `canonical`, Open Graph, `sitemap.xml`, `robots.txt` — если переедете с GitHub Pages.
 - [ ] **Фото сборок** — при желании сжать или перевести в WebP.
-- [ ] **VK-токен** — только новый, через секреты Cloudflare.
+- [ ] **VK-токен** — сейчас не задан, уведомления во ВКонтакте выключены. Выпустите новый токен с правом `messages` и добавьте секретом Cloudflare; письма на `pc-review@gmail.com` работают уже сейчас.
 - [ ] Проверить политику конфиденциальности с юристом.
