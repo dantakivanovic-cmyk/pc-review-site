@@ -4,7 +4,7 @@
 
 var WORKER = 'https://pc-review-api.pcreview.workers.dev';
 var SITE_ORIGIN = 'https://dantakivanovic-cmyk.github.io';
-var NOTIFY_EMAIL = 'pc-review@gmail.com';
+var DEFAULT_NOTIFY_EMAIL = 'pc-review@gmail.com';
 var ALLOWED_PATHS = {
   '/api/health': true,
   '/api/submit-order': true,
@@ -74,6 +74,16 @@ function proxy(e, method) {
   return json(data);
 }
 
+function notifyEmail() {
+  var value = '';
+  try {
+    value = PropertiesService.getScriptProperties().getProperty('NOTIFY_EMAIL') || '';
+  } catch (err) {
+    console.error('Cannot read NOTIFY_EMAIL: ' + err);
+  }
+  return value.trim() || DEFAULT_NOTIFY_EMAIL;
+}
+
 function sendOrderEmail(raw) {
   var order = JSON.parse(raw);
   var lines = [
@@ -88,7 +98,7 @@ function sendOrderEmail(raw) {
   lines.push('Время (МСК): ' + Utilities.formatDate(new Date(), 'Europe/Moscow', 'dd.MM.yyyy HH:mm'));
 
   MailApp.sendEmail({
-    to: NOTIFY_EMAIL,
+    to: notifyEmail(),
     subject: 'Новая заявка с сайта PC review',
     body: lines.join('\n')
   });
@@ -102,7 +112,7 @@ function json(data) {
 /* Запустите вручную из редактора, чтобы выдать права на отправку почты. */
 function testEmail() {
   MailApp.sendEmail({
-    to: NOTIFY_EMAIL,
+    to: notifyEmail(),
     subject: 'PC review: проверка уведомлений',
     body: 'Если вы видите это письмо, уведомления о заявках настроены.'
   });

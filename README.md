@@ -107,6 +107,8 @@ https://script.google.com/macros/s/AKfycbyKYaZCLdtqgrqIKKzS6yvMhOFNTx0RvOKG7ffGX
 
 Релей уже развёрнут. При изменении кода обновите развёртывание по инструкции в `relay/README.md` — URL при этом сохранится.
 
+Почта получателя задаётся свойством скрипта `NOTIFY_EMAIL` в Apps Script (**Настройки проекта → Свойства скрипта**). Если свойство не задано, используется `pc-review@gmail.com`. Передеплой после смены адреса не нужен; можно указать несколько адресов через запятую.
+
 ### Подключение сайта к API
 
 В `docs/index.html`, `docs/katalog.html`, `docs/kontakti.html` уже указан адрес релея:
