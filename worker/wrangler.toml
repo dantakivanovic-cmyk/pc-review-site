@@ -2,6 +2,11 @@ name = "pc-review-api"
 main = "index.js"
 compatibility_date = "2026-11-01"
 
+[vars]
+# Получатель уведомлений ВК. Не секрет, но хранится в конфиге,
+# чтобы не потеряться при деплое через Wrangler.
+ADMIN_VK_ID = "523418464"
+
 [[d1_databases]]
 binding = "DB"
 database_name = "pc-review-db"
