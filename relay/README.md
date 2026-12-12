@@ -32,12 +32,13 @@ https://script.google.com/macros/s/AKfycbyKYaZCLdtqgrqIKKzS6yvMhOFNTx0RvOKG7ffGX
 GET  <relay>?path=/api/health
 GET  <relay>?path=/api/visitors/today
 POST <relay>?path=/api/submit-order          (тело — JSON)
+POST <relay>?path=/api/bot-order             (тело — JSON от ВК-бота)
 POST <relay>?path=/api/visitors/register&clientId=...&clientUa=...
 ```
 
-Разрешены только четыре пути из `ALLOWED_PATHS`. Админский `/api/orders`
-через релей недоступен — заявки смотрите напрямую в D1 или с `X-Admin-Secret`
-через Worker.
+Разрешены только публичные пути из `ALLOWED_PATHS`. Админские `/api/orders`
+и `/api/bot-orders` через релей недоступны — заявки смотрите напрямую в D1
+или с `X-Admin-Secret` через Worker.
 
 ## Письма
 

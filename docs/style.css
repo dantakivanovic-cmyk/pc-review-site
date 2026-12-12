@@ -1605,6 +1605,18 @@ textarea {
   box-shadow: 0 16px 36px -10px rgba(42, 171, 238, 0.7);
 }
 
+.float-btn--vk {
+  border-color: transparent;
+  background: linear-gradient(135deg, #4c8bf5, #0a5bd3);
+  color: #fff;
+}
+
+.float-btn--vk:hover {
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 16px 36px -10px rgba(76, 139, 245, 0.7);
+}
+
 .float-btn--top {
   opacity: 0;
   visibility: hidden;

@@ -8,8 +8,18 @@ var DEFAULT_NOTIFY_EMAIL = 'pc-review@gmail.com';
 var ALLOWED_PATHS = {
   '/api/health': true,
   '/api/submit-order': true,
+  '/api/bot-order': true,
   '/api/visitors/register': true,
   '/api/visitors/today': true
+};
+
+var BOT_TYPE_LABELS = {
+  buy: 'Покупка / сборка',
+  sell: 'Продажа ПК',
+  question: 'Вопрос',
+  build: 'Своя сборка',
+  repair: 'Ремонт',
+  review: 'Отзыв'
 };
 
 function doGet(e) {
@@ -71,6 +81,14 @@ function proxy(e, method) {
     }
   }
 
+  if (path === '/api/bot-order' && method === 'POST' && data && data.success) {
+    try {
+      sendBotOrderEmail(options.payload);
+    } catch (err) {
+      console.error('Bot order email failed: ' + err);
+    }
+  }
+
   return json(data);
 }
 
@@ -100,6 +118,32 @@ function sendOrderEmail(raw) {
   MailApp.sendEmail({
     to: notifyEmail(),
     subject: 'Новая заявка с сайта PC review',
+    body: lines.join('\n')
+  });
+}
+
+function sendBotOrderEmail(raw) {
+  var order = JSON.parse(raw);
+  var typeLabel = BOT_TYPE_LABELS[order.type] || order.type || 'Заявка';
+  var lines = [
+    'Новая заявка из ВК-бота PC review',
+    'Тип: ' + typeLabel,
+    'Имя: ' + (order.name || ''),
+    'Контакт: ' + (order.contact || '')
+  ];
+  if (order.build) {
+    lines.push('Сборка: ' + order.build + (order.price_label ? ' — ' + order.price_label : ''));
+  }
+  if (order.budget) lines.push('Бюджет: ' + order.budget);
+  if (order.message) lines.push('Сообщение: ' + order.message);
+  if (order.vk_link) lines.push('Профиль: ' + order.vk_link);
+  if (order.photos) lines.push('Фото в ВК: ' + order.photos + ' шт.');
+  lines.push('Номер в боте: #' + (order.local_id || '—'));
+  lines.push('Время (МСК): ' + Utilities.formatDate(new Date(), 'Europe/Moscow', 'dd.MM.yyyy HH:mm'));
+
+  MailApp.sendEmail({
+    to: notifyEmail(),
+    subject: 'PC review: заявка из ВК-бота — ' + typeLabel,
     body: lines.join('\n')
   });
 }

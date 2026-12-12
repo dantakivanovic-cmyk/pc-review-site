@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "brand": {
+    "name": "PC review",
+    "tagline": "Собираем ПК, которые не хочется выключать",
+    "city": "Алексеевка",
+    "address": "г. Алексеевка, 1-ый пер. Мостовой, 2Б",
+    "phone": "+7 (952) 430-79-76",
+    "phone_raw": "+79524307976",
+    "telegram": "@pc_skupka",
+    "telegram_url": "https://t.me/pc_skupka",
+    "email": "pc-review@gmail.com",
+    "hours": "Пн–Пт: 9:00–21:00",
+    "guarantee_months": 12,
+    "site": "https://dantakivanovic-cmyk.github.io/pc-review-site/",
+    "catalog": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html",
+    "order": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html",
+    "vk": "https://vk.com/club237856528"
+  },
+  "builds": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "badge": "Для 1080p",
+      "tagline": "Киберспорт и популярные игры на высоких настройках",
+      "price": 97000,
+      "price_label": "97 000 ₽",
+      "scenario": "1080p · высокие · 100+ FPS",
+      "image": "assets/pc-starter.JPG",
+      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#starter",
+      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=starter#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 5 5600 · 6/12"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5060 · 8 ГБ"},
+        {"label": "Память", "value": "16 ГБ DDR4 · 3200 МГц"},
+        {"label": "Накопитель", "value": "512 ГБ NVMe M.2"},
+        {"label": "Блок питания", "value": "650 Вт · Bronze"},
+        {"label": "Охлаждение", "value": "Башня · 4 трубки"},
+        {"label": "Корпус", "value": "mATX на выбор"}
+      ]
+    },
+    {
+      "id": "gamer-pro",
+      "name": "Gamer Pro",
+      "badge": "Хит · 1440p",
+      "tagline": "Баланс для 1440p: высокие настройки и стабильные 120+ FPS",
+      "price": 147000,
+      "price_label": "147 000 ₽",
+      "scenario": "1440p · высокие · 120+ FPS",
+      "image": "assets/pc-pro.JPG",
+      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#gamer-pro",
+      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=gamer-pro#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 5 7500F · 6/12"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5070 · 12 ГБ"},
+        {"label": "Память", "value": "32 ГБ DDR5 · 6000 МГц"},
+        {"label": "Накопитель", "value": "1 ТБ NVMe Gen4"},
+        {"label": "Блок питания", "value": "750 Вт · Gold"},
+        {"label": "Охлаждение", "value": "СЖО 240 мм"},
+        {"label": "Корпус", "value": "ATX с продувом"}
+      ]
+    },
+    {
+      "id": "ultimate",
+      "name": "Ultimate",
+      "badge": "Флагман · 4K",
+      "tagline": "4K на ультра или 1440p на 240 Гц — без компромиссов",
+      "price": 287000,
+      "price_label": "287 000 ₽",
+      "scenario": "4K · ультра · 100+ FPS",
+      "image": "assets/pc-ultimate.JPG",
+      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#ultimate",
+      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=ultimate#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 7 9800X3D · 8/16"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5080 · 16 ГБ"},
+        {"label": "Память", "value": "48 ГБ DDR5 · 6000 МГц"},
+        {"label": "Накопитель", "value": "2 ТБ NVMe Gen4"},
+        {"label": "Блок питания", "value": "1000 Вт · Platinum"},
+        {"label": "Охлаждение", "value": "СЖО 360 мм"},
+        {"label": "Корпус", "value": "Full-Tower / панорама"}
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "badge": "Для работы",
+      "tagline": "Монтаж 4K, 3D, нейросети и тяжёлые рабочие задачи",
+      "price": 224000,
+      "price_label": "224 000 ₽",
+      "scenario": "4K-монтаж · 3D · AI",
+      "image": "assets/pc-creator.jpg",
+      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#creator",
+      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=creator#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 9 7900X · 12/24"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5070 Ti · 16 ГБ"},
+        {"label": "Память", "value": "64 ГБ DDR5 · 5600 МГц"},
+        {"label": "Накопитель", "value": "2 ТБ NVMe Gen4 + 2 ТБ HDD"},
+        {"label": "Блок питания", "value": "850 Вт · Gold"},
+        {"label": "Охлаждение", "value": "СЖО 280 мм"},
+        {"label": "Корпус", "value": "ATX с шумоизоляцией"}
+      ]
+    }
+  ]
+}
