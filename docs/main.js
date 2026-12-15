@@ -224,6 +224,33 @@
         }
       }
     });
+
+    /* ---------- Передача сборки из конфигуратора ---------- */
+    if (page === "contacts") {
+      let storedConfig = "";
+      try {
+        storedConfig = sessionStorage.getItem("pc-review-config") || "";
+      } catch (error) {
+        storedConfig = "";
+      }
+
+      if (storedConfig) {
+        buildSelect.value = "custom";
+        const messageField = $("#message");
+        if (messageField) {
+          const currentMessage = messageField.value.trim();
+          messageField.value = currentMessage
+            ? `${storedConfig}\n\n${currentMessage}`
+            : storedConfig;
+        }
+        showBuildHint("Своя конфигурация");
+        try {
+          sessionStorage.removeItem("pc-review-config");
+        } catch (error) {
+          /* Если хранилище недоступно, текст уже перенесён в форму. */
+        }
+      }
+    }
   }
 
   /* ---------- Маска телефона ---------- */
