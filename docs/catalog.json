@@ -13,9 +13,9 @@
     "email": "pc-review@gmail.com",
     "hours": "Пн–Пт: 9:00–21:00",
     "guarantee_months": 12,
-    "site": "https://dantakivanovic-cmyk.github.io/pc-review-site/",
-    "catalog": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html",
-    "order": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html",
+    "site": "https://pc-review.ru/",
+    "catalog": "https://pc-review.ru/katalog.html",
+    "order": "https://pc-review.ru/kontakti.html",
     "vk": "https://vk.com/club237856528"
   },
   "builds": [
@@ -28,8 +28,8 @@
       "price_label": "97 000 ₽",
       "scenario": "1080p · высокие · 100+ FPS",
       "image": "assets/pc-starter.JPG",
-      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#starter",
-      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=starter#form",
+      "url": "https://pc-review.ru/katalog.html#starter",
+      "order_url": "https://pc-review.ru/kontakti.html?build=starter#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 5 5600 · 6/12"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5060 · 8 ГБ"},
@@ -49,8 +49,8 @@
       "price_label": "147 000 ₽",
       "scenario": "1440p · высокие · 120+ FPS",
       "image": "assets/pc-pro.JPG",
-      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#gamer-pro",
-      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=gamer-pro#form",
+      "url": "https://pc-review.ru/katalog.html#gamer-pro",
+      "order_url": "https://pc-review.ru/kontakti.html?build=gamer-pro#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 5 7500F · 6/12"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5070 · 12 ГБ"},
@@ -70,8 +70,8 @@
       "price_label": "287 000 ₽",
       "scenario": "4K · ультра · 100+ FPS",
       "image": "assets/pc-ultimate.JPG",
-      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#ultimate",
-      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=ultimate#form",
+      "url": "https://pc-review.ru/katalog.html#ultimate",
+      "order_url": "https://pc-review.ru/kontakti.html?build=ultimate#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 7 9800X3D · 8/16"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5080 · 16 ГБ"},
@@ -91,8 +91,8 @@
       "price_label": "224 000 ₽",
       "scenario": "4K-монтаж · 3D · AI",
       "image": "assets/pc-creator.jpg",
-      "url": "https://dantakivanovic-cmyk.github.io/pc-review-site/katalog.html#creator",
-      "order_url": "https://dantakivanovic-cmyk.github.io/pc-review-site/kontakti.html?build=creator#form",
+      "url": "https://pc-review.ru/katalog.html#creator",
+      "order_url": "https://pc-review.ru/kontakti.html?build=creator#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 9 7900X · 12/24"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5070 Ti · 16 ГБ"},

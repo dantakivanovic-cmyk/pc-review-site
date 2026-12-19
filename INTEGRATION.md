@@ -37,7 +37,7 @@ Cloudflare Worker (worker/index.js) ──► D1:
 | Заявки | D1 `bot_orders`, локальный `orders.jsonl` | автоматически |
 
 `docs/catalog.json` отдаётся сайтом по адресу
-`https://dantakivanovic-cmyk.github.io/pc-review-site/catalog.json` — его можно
+`https://pc-review.ru/catalog.json` — его можно
 читать из любых внешних интеграций. Бот читает свой локальный
 `/opt/vkbot/catalog.json`, поэтому после правки каталога скопируйте файл на
 сервер и перезапустите `vkbot`.
@@ -106,7 +106,7 @@ journalctl -u vkbot -n 50 --no-pager
 В `.env` должны быть:
 
 ```ini
-SITE_URL=https://dantakivanovic-cmyk.github.io/pc-review-site/
+SITE_URL=https://pc-review.ru/
 API_BASE=https://script.google.com/macros/s/AKfycby.../exec
 BOT_ORDER_PATH=/api/bot-order
 API_ENABLED=1
@@ -120,7 +120,7 @@ SUPPORT_USERNAME=@pc_skupka
 
 - кнопки ВК в шапке, подвале, плавающей кнопке и на странице контактов;
 - форму на `kontakti.html`;
-- `https://dantakivanovic-cmyk.github.io/pc-review-site/catalog.json`.
+- `https://pc-review.ru/catalog.json`.
 
 ## Проверка сквозной заявки
 
@@ -130,7 +130,7 @@ SUPPORT_USERNAME=@pc_skupka
 curl -sS -X POST \
   "https://script.google.com/macros/s/AKfycbyKYaZCLdtqgrqIKKzS6yvMhOFNTx0RvOKG7ffGXxzPh8jz-xoDkaWUHQ3vFncXr6fl/exec?path=%2Fapi%2Fbot-order" \
   -H "Content-Type: application/json" \
-  -H "Origin: https://dantakivanovic-cmyk.github.io" \
+  -H "Origin: https://pc-review.ru" \
   --data '{"source":"vk_bot","type":"question","name":"Тест","contact":"https://vk.com/id1","message":"Проверка интеграции","local_id":1,"vk_user_id":"1","vk_link":"https://vk.com/id1"}'
 ```
 

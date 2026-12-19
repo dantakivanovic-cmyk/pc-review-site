@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://dantakivanovic-cmyk.github.io/pc-review-site/sitemap.xml
+Sitemap: https://pc-review.ru/sitemap.xml

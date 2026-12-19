@@ -51,7 +51,7 @@ powershell -ExecutionPolicy Bypass -File .\preview.ps1
 2. **Settings → Pages → Build and deployment**:
    - Source: **Deploy from a branch**;
    - Branch: **main**, папка **/docs**.
-3. Сайт: `https://dantakivanovic-cmyk.github.io/pc-review-site/`.
+3. Сайт: `https://pc-review.ru/`.
 
 Папка `docs/` выбрана специально: GitHub Pages не отдаёт исходники API и README.
 

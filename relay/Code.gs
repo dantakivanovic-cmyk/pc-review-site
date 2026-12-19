@@ -3,7 +3,7 @@
    поэтому Apps Script выступает тонким прокси. */
 
 var WORKER = 'https://pc-review-api.pcreview.workers.dev';
-var SITE_ORIGIN = 'https://dantakivanovic-cmyk.github.io';
+var SITE_ORIGIN = 'https://pc-review.ru';
 var DEFAULT_NOTIFY_EMAIL = 'pc-review@gmail.com';
 var ALLOWED_PATHS = {
   '/api/health': true,

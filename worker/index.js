@@ -12,6 +12,7 @@
 
 const ALLOWED_ORIGINS = new Set([
   "https://dantakivanovic-cmyk.github.io",
+  "https://pc-review.ru",
   "http://localhost:8787",
   "http://127.0.0.1:8787",
   "http://localhost:3000",
