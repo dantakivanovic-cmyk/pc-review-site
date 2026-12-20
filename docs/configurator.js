@@ -27,22 +27,22 @@
   ];
 
   const CASES = [
-    { id: "case-ch370", brand: "Deepcool", model: "CH370", style: "classic", size: "mATX", formFactors: ["mATX"], maxGpu: 320, maxCooler: 165, radiators: [240, 280], hddBays: 2 },
-    { id: "case-a3-matx", brand: "Lian Li", model: "A3-mATX", style: "classic", size: "mATX", formFactors: ["mATX"], maxGpu: 415, maxCooler: 165, radiators: [240, 280, 360], hddBays: 1 },
-    { id: "case-2500x", brand: "Corsair", model: "2500X", style: "aquarium", size: "mATX", formFactors: ["mATX"], maxGpu: 400, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-o11-evo", brand: "Lian Li", model: "O11 Dynamic EVO", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 420, maxCooler: 167, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-o11-vision", brand: "Lian Li", model: "O11 Vision", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 455, maxCooler: 167, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-lancool216", brand: "Lian Li", model: "Lancool 216", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 392, maxCooler: 180, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-morpheus", brand: "Deepcool", model: "Morpheus", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 420, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-ch560", brand: "Deepcool", model: "CH560 Digital", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 380, maxCooler: 175, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-h6flow", brand: "NZXT", model: "H6 Flow", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 365, maxCooler: 163, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-h7flow", brand: "NZXT", model: "H7 Flow", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 400, maxCooler: 185, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-h9elite", brand: "NZXT", model: "H9 Elite", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 435, maxCooler: 165, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-6500x", brand: "Corsair", model: "6500X", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 400, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-4000d", brand: "Corsair", model: "4000D Airflow", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 360, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-north", brand: "Fractal Design", model: "North", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 355, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
-    { id: "case-o11-xl", brand: "Lian Li", model: "O11 Dynamic XL", style: "aquarium", size: "Full-Tower", formFactors: ["ATX", "mATX"], maxGpu: 446, maxCooler: 167, radiators: [240, 280, 360, 420], hddBays: 4 },
-    { id: "case-7000d", brand: "Corsair", model: "7000D Airflow", style: "classic", size: "Full-Tower", formFactors: ["ATX", "mATX"], maxGpu: 450, maxCooler: 190, radiators: [240, 280, 360, 420], hddBays: 6 }
+    { id: "case-ch370", image: "assets/cases/case-ch370.jpg", brand: "Deepcool", model: "CH370", style: "classic", size: "mATX", formFactors: ["mATX"], maxGpu: 320, maxCooler: 165, radiators: [240, 280], hddBays: 2 },
+    { id: "case-a3-matx", image: "assets/cases/case-a3-matx.jpg", brand: "Lian Li", model: "A3-mATX", style: "classic", size: "mATX", formFactors: ["mATX"], maxGpu: 415, maxCooler: 165, radiators: [240, 280, 360], hddBays: 1 },
+    { id: "case-2500x", image: "assets/cases/case-2500x.jpg", brand: "Corsair", model: "2500X", style: "aquarium", size: "mATX", formFactors: ["mATX"], maxGpu: 400, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-o11-evo", image: "assets/cases/case-o11-evo.jpg", brand: "Lian Li", model: "O11 Dynamic EVO", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 420, maxCooler: 167, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-o11-vision", image: "assets/cases/case-o11-vision.jpg", brand: "Lian Li", model: "O11 Vision", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 455, maxCooler: 167, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-lancool216", image: "assets/cases/case-lancool216.jpg", brand: "Lian Li", model: "Lancool 216", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 392, maxCooler: 180, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-morpheus", image: "assets/cases/case-morpheus.jpg", brand: "Deepcool", model: "Morpheus", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 420, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-ch560", image: "assets/cases/case-ch560.jpg", brand: "Deepcool", model: "CH560 Digital", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 380, maxCooler: 175, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-h6flow", image: "assets/cases/case-h6flow.jpg", brand: "NZXT", model: "H6 Flow", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 365, maxCooler: 163, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-h7flow", image: "assets/cases/case-h7flow.jpg", brand: "NZXT", model: "H7 Flow", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 400, maxCooler: 185, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-h9elite", image: "assets/cases/case-h9elite.jpg", brand: "NZXT", model: "H9 Elite", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 435, maxCooler: 165, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-6500x", image: "assets/cases/case-6500x.jpg", brand: "Corsair", model: "6500X", style: "aquarium", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 400, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-4000d", image: "assets/cases/case-4000d.jpg", brand: "Corsair", model: "4000D Airflow", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 360, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-north", image: "assets/cases/case-north.jpg", brand: "Fractal Design", model: "North", style: "classic", size: "ATX", formFactors: ["ATX", "mATX"], maxGpu: 355, maxCooler: 170, radiators: [240, 280, 360], hddBays: 2 },
+    { id: "case-o11-xl", image: "assets/cases/case-o11-xl.jpg", brand: "Lian Li", model: "O11 Dynamic XL", style: "aquarium", size: "Full-Tower", formFactors: ["ATX", "mATX"], maxGpu: 446, maxCooler: 167, radiators: [240, 280, 360, 420], hddBays: 4 },
+    { id: "case-7000d", image: "assets/cases/case-7000d.jpg", brand: "Corsair", model: "7000D Airflow", style: "classic", size: "Full-Tower", formFactors: ["ATX", "mATX"], maxGpu: 450, maxCooler: 190, radiators: [240, 280, 360, 420], hddBays: 6 }
   ];
 
   const CPUS = [
@@ -740,6 +740,46 @@
   // ШАГ 1. КОРПУС
   // ============================================================
 
+  function caseCard(item) {
+    const selected = state.caseId === item.id;
+    const button = h("button", {
+      type: "button",
+      class: "config-option config-option--case",
+      "aria-pressed": selected ? "true" : "false",
+      onclick: () => selectCase(item.id)
+    });
+
+    const media = h("span", { class: "config-case-media" });
+    const img = h("img", {
+      src: item.image,
+      alt: `${item.brand} ${item.model}`,
+      loading: "lazy",
+      decoding: "async",
+      width: 1000,
+      height: 1000
+    });
+    media.appendChild(img);
+    button.appendChild(media);
+
+    const body = h("span", { class: "config-case-body" });
+    body.appendChild(h("span", { class: "config-option-title", text: `${item.brand} ${item.model}` }));
+    body.appendChild(h("span", { class: "config-option-sub", text: `${caseStyleLabel(item.style)} · ${item.size}` }));
+    body.appendChild(h("span", { class: "config-option-sub", text: `Плата: ${item.formFactors.join(" / ")}` }));
+    body.appendChild(h("span", { class: "config-option-sub", text: `Видеокарта до ${item.maxGpu} мм · кулер до ${item.maxCooler} мм` }));
+    body.appendChild(h("span", { class: "config-option-sub", text: `СЖО: ${item.radiators.join(" / ")} мм · HDD: ${item.hddBays}` }));
+    body.appendChild(h("span", { class: "config-option-badge", text: item.size }));
+    button.appendChild(body);
+
+    if (selected) {
+      button.appendChild(h("span", {
+        class: "config-option-check",
+        "aria-hidden": "true",
+        text: "✓"
+      }));
+    }
+    return button;
+  }
+
   function renderCaseStep() {
     const styles = [
       { value: "all", label: "Все" },
@@ -786,20 +826,9 @@
       return;
     }
 
-    const grid = h("div", { class: "config-grid", role: "group", "aria-label": "Корпуса" });
+    const grid = h("div", { class: "config-grid config-grid--cases", role: "group", "aria-label": "Корпуса" });
     for (const item of list) {
-      grid.appendChild(card({
-        title: `${item.brand} ${item.model}`,
-        lines: [
-          `${caseStyleLabel(item.style)} · ${item.size}`,
-          `Плата: ${item.formFactors.join(" / ")}`,
-          `Видеокарта до ${item.maxGpu} мм · кулер до ${item.maxCooler} мм`,
-          `СЖО: ${item.radiators.join(" / ")} мм · HDD: ${item.hddBays}`
-        ],
-        badge: item.size,
-        selected: state.caseId === item.id,
-        onClick: () => selectCase(item.id)
-      }));
+      grid.appendChild(caseCard(item));
     }
     els.stepContent.appendChild(grid);
   }
