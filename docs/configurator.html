@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Конфигуратор ПК — PC review</title>
-  <meta name="description" content="Пошаговый конфигуратор ПК: корпус, процессор, материнская плата, видеокарта, память, накопители, охлаждение и блок питания. Только совместимые комплектующие.">
+  <meta name="description" content="Пошаговый конфигуратор ПК: готовые сборки или сборка с нуля — корпус, процессор, материнская плата, видеокарта, память, накопители, охлаждение и блок питания. Только совместимые комплектующие.">
   <meta name="theme-color" content="#07080b">
   <meta name="api-base" content="https://script.google.com/macros/s/AKfycbyKYaZCLdtqgrqIKKzS6yvMhOFNTx0RvOKG7ffGXxzPh8jz-xoDkaWUHQ3vFncXr6fl/exec">
   <link rel="canonical" href="https://pc-review.ru/configurator.html">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PC review">
   <meta property="og:title" content="Конфигуратор ПК — PC review">
-  <meta property="og:description" content="Соберите совместимый ПК по шагам: корпус, процессор, плата, видеокарта, память, накопители, охлаждение и блок питания.">
+  <meta property="og:description" content="Готовые сборки PC review или своя сборка по шагам: корпус, процессор, плата, видеокарта, память, накопители, охлаждение и блок питания — только совместимые варианты, с оценкой FPS, шума и питания.">
   <meta property="og:url" content="https://pc-review.ru/configurator.html">
   <meta property="og:image" content="https://pc-review.ru/assets/pc-ultimate.JPG">
   <meta name="twitter:card" content="summary_large_image">
@@ -88,11 +88,11 @@
       </nav>
       <h1 class="reveal">Соберите <em>свой</em> ПК</h1>
       <p class="lead reveal" style="--delay:70ms">
-        Девять шагов и только совместимые варианты. Проверяем сокет, форм-фактор, длину видеокарты, высоту кулера, слоты M.2, порты SATA и мощность блока питания.
+        Десять шагов и только совместимые варианты. Начните с готовой сборки PC review или соберите ПК с нуля: проверяем сокет, форм-фактор, длину видеокарты, высоту кулера, слоты M.2, порты SATA и мощность блока питания.
       </p>
       <p class="config-hero-note reveal" style="--delay:120ms">
         <svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield"/></svg>
-        Можно вернуться к любому шагу. Черновик сохраняется в браузере.
+        Без цен: оценка FPS, шума и питания, сравнение со сборками и ссылка на конфигурацию. Черновик сохраняется в браузере.
       </p>
     </div>
   </section>
@@ -105,12 +105,12 @@
             <div class="config-progress-head">
               <div>
                 <span class="config-progress-kicker">Сборка</span>
-                <span class="config-progress-label" id="config-progress-label">Шаг 1 из 9</span>
+                <span class="config-progress-label" id="config-progress-label">Шаг 1 из 10</span>
               </div>
               <button class="btn btn--ghost btn--sm" type="button" id="config-reset">Начать заново</button>
             </div>
             <ol class="config-progress-steps" id="config-progress-steps"></ol>
-            <div class="config-progress-bar" role="progressbar" aria-valuemin="1" aria-valuemax="9" aria-valuenow="1" aria-labelledby="config-progress-label">
+            <div class="config-progress-bar" role="progressbar" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1" aria-labelledby="config-progress-label">
               <span id="config-progress-fill"></span>
             </div>
           </div>
@@ -146,6 +146,7 @@
 
             <div class="config-summary-actions">
               <button class="btn btn--ghost btn--sm btn--block" type="button" id="config-copy">Скопировать конфигурацию</button>
+              <button class="btn btn--ghost btn--sm btn--block" type="button" id="config-share">Поделиться ссылкой</button>
               <button class="btn btn--accent btn--block" type="button" id="config-send">Отправить конфигурацию</button>
               <p class="config-summary-note" id="config-summary-note">Проверяем совместимость и передаём сборку в форму заявки.</p>
             </div>

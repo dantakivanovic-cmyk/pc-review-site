@@ -46,38 +46,38 @@
   ];
 
   const CPUS = [
-    { id: "cpu-r5-5600", brand: "AMD", name: "AMD Ryzen 5 5600", socket: "AM4", ram: "DDR4", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p" },
-    { id: "cpu-r5-5700x3d", brand: "AMD", name: "AMD Ryzen 5 5700X3D", socket: "AM4", ram: "DDR4", cores: 8, threads: 16, tdp: 105, igpu: false, class: "1080p/1440p" },
-    { id: "cpu-r5-7500f", brand: "AMD", name: "AMD Ryzen 5 7500F", socket: "AM5", ram: "DDR5", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p/1440p" },
-    { id: "cpu-r5-7600x", brand: "AMD", name: "AMD Ryzen 5 7600X", socket: "AM5", ram: "DDR5", cores: 6, threads: 12, tdp: 105, igpu: true, class: "1080p/1440p" },
-    { id: "cpu-r7-7700x", brand: "AMD", name: "AMD Ryzen 7 7700X", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 105, igpu: true, class: "1440p" },
-    { id: "cpu-r7-7800x3d", brand: "AMD", name: "AMD Ryzen 7 7800X3D", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 120, igpu: true, class: "1440p/4K" },
-    { id: "cpu-r7-9700x", brand: "AMD", name: "AMD Ryzen 7 9700X", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 65, igpu: true, class: "1440p" },
-    { id: "cpu-r7-9800x3d", brand: "AMD", name: "AMD Ryzen 7 9800X3D", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 120, igpu: true, class: "4K" },
-    { id: "cpu-r9-7900x", brand: "AMD", name: "AMD Ryzen 9 7900X", socket: "AM5", ram: "DDR5", cores: 12, threads: 24, tdp: 170, igpu: true, class: "работа" },
-    { id: "cpu-r9-7950x", brand: "AMD", name: "AMD Ryzen 9 7950X", socket: "AM5", ram: "DDR5", cores: 16, threads: 32, tdp: 170, igpu: true, class: "работа" },
-    { id: "cpu-r9-9900x", brand: "AMD", name: "AMD Ryzen 9 9900X", socket: "AM5", ram: "DDR5", cores: 12, threads: 24, tdp: 120, igpu: true, class: "работа/игры" },
-    { id: "cpu-r9-9950x", brand: "AMD", name: "AMD Ryzen 9 9950X", socket: "AM5", ram: "DDR5", cores: 16, threads: 32, tdp: 170, igpu: true, class: "работа" },
-    { id: "cpu-i5-12400f", brand: "Intel", name: "Intel Core i5-12400F", socket: "LGA1700", ram: "DDR5", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p" },
-    { id: "cpu-i5-13400f", brand: "Intel", name: "Intel Core i5-13400F", socket: "LGA1700", ram: "DDR5", cores: 10, threads: 16, tdp: 65, igpu: false, class: "1080p/1440p" },
-    { id: "cpu-i5-14400f", brand: "Intel", name: "Intel Core i5-14400F", socket: "LGA1700", ram: "DDR5", cores: 10, threads: 16, tdp: 65, igpu: false, class: "1080p/1440p" },
-    { id: "cpu-i5-14600kf", brand: "Intel", name: "Intel Core i5-14600KF", socket: "LGA1700", ram: "DDR5", cores: 14, threads: 20, tdp: 125, igpu: false, class: "1440p" },
-    { id: "cpu-i7-14700kf", brand: "Intel", name: "Intel Core i7-14700KF", socket: "LGA1700", ram: "DDR5", cores: 20, threads: 28, tdp: 125, igpu: false, class: "1440p/4K/работа" },
-    { id: "cpu-ultra5-245k", brand: "Intel", name: "Intel Core Ultra 5 245K", socket: "LGA1851", ram: "DDR5", cores: 14, threads: 14, tdp: 125, igpu: true, class: "1440p" },
-    { id: "cpu-ultra7-265k", brand: "Intel", name: "Intel Core Ultra 7 265K", socket: "LGA1851", ram: "DDR5", cores: 20, threads: 20, tdp: 125, igpu: true, class: "1440p/4K/работа" },
-    { id: "cpu-ultra9-285k", brand: "Intel", name: "Intel Core Ultra 9 285K", socket: "LGA1851", ram: "DDR5", cores: 24, threads: 24, tdp: 125, igpu: true, class: "4K/работа" }
+    { id: "cpu-r5-5600", game: 86, brand: "AMD", name: "AMD Ryzen 5 5600", socket: "AM4", ram: "DDR4", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p" },
+    { id: "cpu-r5-5700x3d", game: 97, brand: "AMD", name: "AMD Ryzen 5 5700X3D", socket: "AM4", ram: "DDR4", cores: 8, threads: 16, tdp: 105, igpu: false, class: "1080p/1440p" },
+    { id: "cpu-r5-7500f", game: 96, brand: "AMD", name: "AMD Ryzen 5 7500F", socket: "AM5", ram: "DDR5", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p/1440p" },
+    { id: "cpu-r5-7600x", game: 100, brand: "AMD", name: "AMD Ryzen 5 7600X", socket: "AM5", ram: "DDR5", cores: 6, threads: 12, tdp: 105, igpu: true, class: "1080p/1440p" },
+    { id: "cpu-r7-7700x", game: 103, brand: "AMD", name: "AMD Ryzen 7 7700X", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 105, igpu: true, class: "1440p" },
+    { id: "cpu-r7-7800x3d", game: 112, brand: "AMD", name: "AMD Ryzen 7 7800X3D", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 120, igpu: true, class: "1440p/4K" },
+    { id: "cpu-r7-9700x", game: 105, brand: "AMD", name: "AMD Ryzen 7 9700X", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 65, igpu: true, class: "1440p" },
+    { id: "cpu-r7-9800x3d", game: 116, brand: "AMD", name: "AMD Ryzen 7 9800X3D", socket: "AM5", ram: "DDR5", cores: 8, threads: 16, tdp: 120, igpu: true, class: "4K" },
+    { id: "cpu-r9-7900x", game: 104, brand: "AMD", name: "AMD Ryzen 9 7900X", socket: "AM5", ram: "DDR5", cores: 12, threads: 24, tdp: 170, igpu: true, class: "работа" },
+    { id: "cpu-r9-7950x", game: 104, brand: "AMD", name: "AMD Ryzen 9 7950X", socket: "AM5", ram: "DDR5", cores: 16, threads: 32, tdp: 170, igpu: true, class: "работа" },
+    { id: "cpu-r9-9900x", game: 110, brand: "AMD", name: "AMD Ryzen 9 9900X", socket: "AM5", ram: "DDR5", cores: 12, threads: 24, tdp: 120, igpu: true, class: "работа/игры" },
+    { id: "cpu-r9-9950x", game: 109, brand: "AMD", name: "AMD Ryzen 9 9950X", socket: "AM5", ram: "DDR5", cores: 16, threads: 32, tdp: 170, igpu: true, class: "работа" },
+    { id: "cpu-i5-12400f", game: 84, brand: "Intel", name: "Intel Core i5-12400F", socket: "LGA1700", ram: "DDR5", cores: 6, threads: 12, tdp: 65, igpu: false, class: "1080p" },
+    { id: "cpu-i5-13400f", game: 92, brand: "Intel", name: "Intel Core i5-13400F", socket: "LGA1700", ram: "DDR5", cores: 10, threads: 16, tdp: 65, igpu: false, class: "1080p/1440p" },
+    { id: "cpu-i5-14400f", game: 95, brand: "Intel", name: "Intel Core i5-14400F", socket: "LGA1700", ram: "DDR5", cores: 10, threads: 16, tdp: 65, igpu: false, class: "1080p/1440p" },
+    { id: "cpu-i5-14600kf", game: 100, brand: "Intel", name: "Intel Core i5-14600KF", socket: "LGA1700", ram: "DDR5", cores: 14, threads: 20, tdp: 125, igpu: false, class: "1440p" },
+    { id: "cpu-i7-14700kf", game: 105, brand: "Intel", name: "Intel Core i7-14700KF", socket: "LGA1700", ram: "DDR5", cores: 20, threads: 28, tdp: 125, igpu: false, class: "1440p/4K/работа" },
+    { id: "cpu-ultra5-245k", game: 94, brand: "Intel", name: "Intel Core Ultra 5 245K", socket: "LGA1851", ram: "DDR5", cores: 14, threads: 14, tdp: 125, igpu: true, class: "1440p" },
+    { id: "cpu-ultra7-265k", game: 101, brand: "Intel", name: "Intel Core Ultra 7 265K", socket: "LGA1851", ram: "DDR5", cores: 20, threads: 20, tdp: 125, igpu: true, class: "1440p/4K/работа" },
+    { id: "cpu-ultra9-285k", game: 103, brand: "Intel", name: "Intel Core Ultra 9 285K", socket: "LGA1851", ram: "DDR5", cores: 24, threads: 24, tdp: 125, igpu: true, class: "4K/работа" }
   ];
 
   const GPUS = [
-    { id: "gpu-rtx-5060", brand: "NVIDIA", name: "GeForce RTX 5060", vram: 8, tdp: 145, length: 250, psuMin: 650, class: "1080p" },
-    { id: "gpu-rtx-5060ti", brand: "NVIDIA", name: "GeForce RTX 5060 Ti", vram: 16, tdp: 180, length: 300, psuMin: 650, class: "1080p/1440p" },
-    { id: "gpu-rtx-5070", brand: "NVIDIA", name: "GeForce RTX 5070", vram: 12, tdp: 250, length: 300, psuMin: 750, class: "1440p" },
-    { id: "gpu-rtx-5070ti", brand: "NVIDIA", name: "GeForce RTX 5070 Ti", vram: 16, tdp: 300, length: 330, psuMin: 750, class: "1440p/4K" },
-    { id: "gpu-rtx-5080", brand: "NVIDIA", name: "GeForce RTX 5080", vram: 16, tdp: 360, length: 340, psuMin: 850, class: "4K" },
-    { id: "gpu-rtx-5090", brand: "NVIDIA", name: "GeForce RTX 5090", vram: 32, tdp: 575, length: 360, psuMin: 1000, class: "4K" },
-    { id: "gpu-rx-9060xt", brand: "AMD", name: "Radeon RX 9060 XT", vram: 16, tdp: 160, length: 270, psuMin: 650, class: "1080p/1440p" },
-    { id: "gpu-rx-9070", brand: "AMD", name: "Radeon RX 9070", vram: 16, tdp: 220, length: 300, psuMin: 750, class: "1440p" },
-    { id: "gpu-rx-9070xt", brand: "AMD", name: "Radeon RX 9070 XT", vram: 16, tdp: 304, length: 330, psuMin: 850, class: "1440p/4K" }
+    { id: "gpu-rtx-5060", perf: 100, brand: "NVIDIA", name: "GeForce RTX 5060", vram: 8, tdp: 145, length: 250, psuMin: 650, class: "1080p" },
+    { id: "gpu-rtx-5060ti", perf: 124, brand: "NVIDIA", name: "GeForce RTX 5060 Ti", vram: 16, tdp: 180, length: 300, psuMin: 650, class: "1080p/1440p" },
+    { id: "gpu-rtx-5070", perf: 152, brand: "NVIDIA", name: "GeForce RTX 5070", vram: 12, tdp: 250, length: 300, psuMin: 750, class: "1440p" },
+    { id: "gpu-rtx-5070ti", perf: 190, brand: "NVIDIA", name: "GeForce RTX 5070 Ti", vram: 16, tdp: 300, length: 330, psuMin: 750, class: "1440p/4K" },
+    { id: "gpu-rtx-5080", perf: 242, brand: "NVIDIA", name: "GeForce RTX 5080", vram: 16, tdp: 360, length: 340, psuMin: 850, class: "4K" },
+    { id: "gpu-rtx-5090", perf: 330, brand: "NVIDIA", name: "GeForce RTX 5090", vram: 32, tdp: 575, length: 360, psuMin: 1000, class: "4K" },
+    { id: "gpu-rx-9060xt", perf: 112, brand: "AMD", name: "Radeon RX 9060 XT", vram: 16, tdp: 160, length: 270, psuMin: 650, class: "1080p/1440p" },
+    { id: "gpu-rx-9070", perf: 158, brand: "AMD", name: "Radeon RX 9070", vram: 16, tdp: 220, length: 300, psuMin: 750, class: "1440p" },
+    { id: "gpu-rx-9070xt", perf: 188, brand: "AMD", name: "Radeon RX 9070 XT", vram: 16, tdp: 304, length: 330, psuMin: 850, class: "1440p/4K" }
   ];
 
   const RAMS = [
@@ -96,6 +96,7 @@
   ];
 
   const STORAGES = [
+    { id: "st-nv3-500", brand: "Kingston", model: "NV3", format: "M.2 NVMe", capacity: 500, interface: "PCIe 4.0" },
     { id: "st-990pro-1t", brand: "Samsung", model: "990 Pro", format: "M.2 NVMe", capacity: 1000, interface: "PCIe 4.0" },
     { id: "st-990pro-2t", brand: "Samsung", model: "990 Pro", format: "M.2 NVMe", capacity: 2000, interface: "PCIe 4.0" },
     { id: "st-990pro-4t", brand: "Samsung", model: "990 Pro", format: "M.2 NVMe", capacity: 4000, interface: "PCIe 4.0" },
@@ -136,6 +137,7 @@
   ];
 
   const PSUS = [
+    { id: "psu-cougar-vte-650", brand: "Cougar", series: "VTE X2", watts: 650, efficiency: "Bronze", modular: "Кабели фиксированные" },
     { id: "psu-cougar-gex-650", brand: "Cougar", series: "GEX", watts: 650, efficiency: "Gold", modular: "Полностью модульный" },
     { id: "psu-cougar-gex-750", brand: "Cougar", series: "GEX", watts: 750, efficiency: "Gold", modular: "Полностью модульный" },
     { id: "psu-cougar-gex-850", brand: "Cougar", series: "GEX", watts: 850, efficiency: "Gold", modular: "Полностью модульный" },
@@ -151,6 +153,76 @@
     { id: "psu-deepcool-pqm-850", brand: "Deepcool", series: "PQ-M", watts: 850, efficiency: "Gold", modular: "Полностью модульный" },
     { id: "psu-deepcool-pxg-1000", brand: "Deepcool", series: "PX-G", watts: 1000, efficiency: "Gold", modular: "Полностью модульный" },
     { id: "psu-deepcool-pxg-1200", brand: "Deepcool", series: "PX-G", watts: 1200, efficiency: "Gold", modular: "Полностью модульный" }
+  ];
+
+  // Готовые сборки = пресеты конфигуратора. Цены здесь не показываем.
+  const PRESETS = [
+    {
+      id: "starter", name: "Starter", badge: "Для 1080p",
+      tagline: "Киберспорт и популярные игры на высоких настройках",
+      scenario: "1080p · высокие · ≈ 80–95 FPS",
+      picks: {
+        caseId: "case-ch370", cpuId: "cpu-r5-5600",
+        mb: { chipset: "B550", vendor: "ASUS", formFactor: "mATX" },
+        gpuId: "gpu-rtx-5060", ramId: "ram-kfb-d4-16-3200",
+        storageIds: ["st-nv3-500"], coolerId: "cl-ak400", psuId: "psu-cougar-vte-650"
+      }
+    },
+    {
+      id: "gamer", name: "Gamer", badge: "1440p · старт",
+      tagline: "Уверенные 1440p на высоких: 16 ГБ видеопамяти и запас на апгрейд",
+      scenario: "1440p · высокие · ≈ 70–85 FPS",
+      picks: {
+        caseId: "case-ch560", cpuId: "cpu-r5-7500f",
+        mb: { chipset: "B650", vendor: "MSI", formFactor: "ATX" },
+        gpuId: "gpu-rtx-5060ti", ramId: "ram-kfb-d5-32-6000",
+        storageIds: ["st-sn850x-1t"], coolerId: "cl-ag400-argb", psuId: "psu-cougar-gex-650"
+      }
+    },
+    {
+      id: "gamer-pro", name: "Gamer Pro", badge: "Хит · 1440p",
+      tagline: "Баланс для 1440p: высокие настройки и стабильные 90+ FPS",
+      scenario: "1440p · высокие · ≈ 85–100 FPS",
+      picks: {
+        caseId: "case-lancool216", cpuId: "cpu-r5-7500f",
+        mb: { chipset: "B650", vendor: "MSI", formFactor: "ATX" },
+        gpuId: "gpu-rtx-5070", ramId: "ram-kfb-d5-32-6000",
+        storageIds: ["st-990pro-1t"], coolerId: "cl-le520", psuId: "psu-cougar-gex-750"
+      }
+    },
+    {
+      id: "ultimate", name: "Ultimate", badge: "Флагман · 4K",
+      tagline: "4K на ультра или 1440p на 240 Гц — без компромиссов",
+      scenario: "4K · ультра · ≈ 70–80 FPS",
+      picks: {
+        caseId: "case-o11-xl", cpuId: "cpu-r7-9800x3d",
+        mb: { chipset: "X870", vendor: "ASUS", formFactor: "ATX" },
+        gpuId: "gpu-rtx-5080", ramId: "ram-gs-tz5-48-6000",
+        storageIds: ["st-990pro-2t"], coolerId: "cl-lf3-360", psuId: "psu-cougar-gex2-1000"
+      }
+    },
+    {
+      id: "titan", name: "Titan", badge: "Максимум · 4K",
+      tagline: "RTX 5090 и X3D-процессор: 4K на ультра с трассировкой лучей",
+      scenario: "4K · ультра · ≈ 90–105 FPS",
+      picks: {
+        caseId: "case-7000d", cpuId: "cpu-r7-9800x3d",
+        mb: { chipset: "X870", vendor: "ASUS", formFactor: "ATX" },
+        gpuId: "gpu-rtx-5090", ramId: "ram-cv-d5-64-5600",
+        storageIds: ["st-9100pro-2t"], coolerId: "cl-lf3-360-argb", psuId: "psu-deepcool-pxg-1200"
+      }
+    },
+    {
+      id: "creator", name: "Creator", badge: "Для работы",
+      tagline: "Монтаж 4K, 3D, нейросети и тяжёлые рабочие задачи",
+      scenario: "4K-монтаж · 3D · AI",
+      picks: {
+        caseId: "case-north", cpuId: "cpu-r9-7900x",
+        mb: { chipset: "X870", vendor: "ASUS", formFactor: "ATX" },
+        gpuId: "gpu-rtx-5070ti", ramId: "ram-kfb-d5-64-5600",
+        storageIds: ["st-990pro-2t", "st-barracuda-2t"], coolerId: "cl-lf3-280", psuId: "psu-cougar-gex-850"
+      }
+    }
   ];
 
   // Платы описываем только связкой вендор + чипсет + форм-фактор.
@@ -192,6 +264,7 @@
   // ============================================================
 
   const STEPS = [
+    { id: "start", title: "Старт", lead: "Начните с готовой сборки PC review или соберите ПК с нуля. Любой комплектующий потом можно заменить." },
     { id: "case", title: "Корпус", lead: "Выберите корпус: от него зависят размер платы, длина видеокарты и высота кулера." },
     { id: "cpu", title: "Процессор", lead: "Сокет процессора определит совместимые материнские платы и тип памяти." },
     { id: "motherboard", title: "Материнская плата", lead: "Сначала чипсет, затем вендор и форм-фактор. Только совместимые варианты." },
@@ -205,7 +278,9 @@
 
   function defaultState() {
     return {
+      v: 2,
       step: 0,
+      comparePreset: null,
       caseId: null,
       cpuId: null,
       mbChipset: null,
@@ -316,6 +391,60 @@
     if (!chip) return [];
     if (!caseItem) return chip.formFactors.slice();
     return chip.formFactors.filter((formFactor) => caseItem.formFactors.includes(formFactor));
+  }
+
+  function formatStorageShort(item) {
+    const volume = item.capacity < 1000
+      ? `${item.capacity} ГБ`
+      : `${ruNumber.format(item.capacity / 1000)} ТБ`;
+    const kind = item.format === "M.2 NVMe" ? "NVMe" : item.format;
+    return `${volume} ${kind}`;
+  }
+
+  function presetToState(preset) {
+    const next = defaultState();
+    const picks = preset.picks;
+    next.caseId = picks.caseId;
+    next.cpuId = picks.cpuId;
+    next.mbChipset = picks.mb.chipset;
+    next.mbVendor = picks.mb.vendor;
+    next.mbFormFactor = picks.mb.formFactor;
+    next.gpuId = picks.gpuId;
+    next.ramId = picks.ramId;
+    next.storageIds = picks.storageIds.slice();
+    next.coolerId = picks.coolerId;
+    next.psuId = picks.psuId;
+    return next;
+  }
+
+  function stateMatchesPreset(candidate, preset) {
+    const picks = preset.picks;
+    return candidate.caseId === picks.caseId &&
+      candidate.cpuId === picks.cpuId &&
+      candidate.mbChipset === picks.mb.chipset &&
+      candidate.mbVendor === picks.mb.vendor &&
+      candidate.mbFormFactor === picks.mb.formFactor &&
+      candidate.gpuId === picks.gpuId &&
+      candidate.ramId === picks.ramId &&
+      candidate.storageIds.length === picks.storageIds.length &&
+      picks.storageIds.every((id) => candidate.storageIds.includes(id)) &&
+      candidate.coolerId === picks.coolerId &&
+      candidate.psuId === picks.psuId;
+  }
+
+  function activePreset(candidate) {
+    const target = candidate || state;
+    return PRESETS.find((preset) => stateMatchesPreset(target, preset)) || null;
+  }
+
+  function withState(candidate, callback) {
+    const previous = state;
+    state = candidate;
+    try {
+      return callback();
+    } finally {
+      state = previous;
+    }
   }
 
   // ============================================================
@@ -571,6 +700,7 @@
     els.summaryCount = $("#config-summary-count");
     els.summaryNote = $("#config-summary-note");
     els.copyBtn = $("#config-copy");
+    els.shareBtn = $("#config-share");
     els.sendBtn = $("#config-send");
     els.modal = $("#config-modal");
     els.modalText = $("#config-modal-text");
@@ -586,6 +716,7 @@
 
   function isStepComplete(stepId) {
     switch (stepId) {
+      case "start": return true;
       case "case": return !!state.caseId;
       case "cpu": return !!state.cpuId;
       case "motherboard": return !!getMb();
@@ -646,6 +777,7 @@
     els.stepContent.classList.add("is-entering");
 
     switch (step.id) {
+      case "start": renderStartStep(); break;
       case "case": renderCaseStep(); break;
       case "cpu": renderCpuStep(); break;
       case "motherboard": renderMotherboardStep(); break;
@@ -660,7 +792,7 @@
     els.prevBtn.disabled = state.step === 0;
     els.nextBtn.hidden = state.step === STEPS.length - 1;
     els.nextBtn.disabled = !isStepComplete(step.id);
-    els.nextBtn.textContent = "Далее";
+    els.nextBtn.textContent = step.id === "start" && !hasSelection() ? "Собрать с нуля" : "Далее";
   }
 
   // ============================================================
@@ -734,6 +866,150 @@
       }));
     }
     return button;
+  }
+
+  // ============================================================
+  // ШАГ 0. СТАРТ: ГОТОВЫЕ СБОРКИ ИЛИ СБОРКА С НУЛЯ
+  // ============================================================
+
+  function presetSpecRows(preset) {
+    return withState(presetToState(preset), () => {
+      const caseItem = getCase();
+      const cpu = getCpu();
+      const mb = getMb();
+      const gpu = getGpu();
+      const ram = getRam();
+      const storages = getStorages();
+      const cooler = getCooler();
+      const psu = getPsu();
+      const shortCpu = (name) => name.replace(/^(AMD|Intel)\s+/, "");
+      return [
+        { label: "Процессор", value: cpu ? shortCpu(cpu.name) : "" },
+        { label: "Видеокарта", value: gpu ? `${gpu.name} · ${gpu.vram} ГБ` : "" },
+        { label: "Плата", value: mb ? `${mb.vendor} ${mb.chipset} · ${mb.formFactor}` : "" },
+        { label: "Память", value: ram ? `${ram.capacity} ГБ ${ram.type}-${ram.speed}` : "" },
+        { label: "Накопители", value: storages.map(formatStorageShort).join(" + ") },
+        {
+          label: "Охлаждение",
+          value: cooler
+            ? (cooler.type === "aio" ? `${cooler.model} · СЖО ${cooler.radiator} мм` : `${cooler.model} · башня`)
+            : ""
+        },
+        { label: "Корпус", value: caseItem ? `${caseItem.brand} ${caseItem.model}` : "" },
+        { label: "Блок питания", value: psu ? `${psu.brand} ${psu.series} · ${psu.watts} Вт ${psu.efficiency}` : "" }
+      ];
+    });
+  }
+
+  function renderStartStep() {
+    els.stepContent.appendChild(h("p", {
+      class: "config-step-lead",
+      text: "Выберите готовую сборку — она заполнит все шаги, а любой комплектующий потом можно заменить. Или соберите ПК с нуля."
+    }));
+
+    const grid = h("div", {
+      class: "config-presets",
+      role: "group",
+      "aria-label": "Готовые сборки и своя сборка"
+    });
+    const currentPreset = activePreset(state);
+
+    for (const preset of PRESETS) {
+      const selected = !!currentPreset && currentPreset.id === preset.id;
+      const evaluation = evaluateBuild(presetToState(preset));
+      const card = h("button", {
+        type: "button",
+        class: "config-preset" + (selected ? " is-selected" : ""),
+        "aria-pressed": selected ? "true" : "false",
+        onclick: () => applyPreset(preset.id)
+      });
+
+      const top = h("div", { class: "config-preset-top" });
+      if (preset.badge) {
+        top.appendChild(h("span", { class: "config-option-badge", text: preset.badge }));
+      }
+      top.appendChild(h("span", {
+        class: "config-preset-check",
+        "aria-hidden": "true",
+        text: selected ? "✓" : "→"
+      }));
+      card.appendChild(top);
+
+      card.appendChild(h("span", { class: "config-preset-name", text: preset.name }));
+      card.appendChild(h("span", { class: "config-preset-scenario", text: preset.scenario }));
+      card.appendChild(h("span", { class: "config-preset-tagline", text: preset.tagline }));
+
+      const specs = h("span", { class: "config-preset-specs" });
+      for (const row of presetSpecRows(preset)) {
+        specs.appendChild(h("span", { class: "config-preset-spec" },
+          h("span", { class: "config-preset-spec-label", text: row.label }),
+          h("span", { class: "config-preset-spec-value", text: row.value })
+        ));
+      }
+      card.appendChild(specs);
+
+      if (evaluation.fps && evaluation.noise && evaluation.power) {
+        card.appendChild(h("span", {
+          class: "config-preset-estimate",
+          text: `≈ ${fmtRange(evaluation.fps.aaa1440)} FPS в 1440p · ≈ ${fmtRange(evaluation.fps.aaa4k)} FPS в 4K · шум ${evaluation.noise.db} дБ · БП ${evaluation.power.watts} Вт`
+        }));
+      }
+      grid.appendChild(card);
+    }
+
+    const isCustom = hasSelection() && !currentPreset;
+    grid.appendChild(h("button", {
+      type: "button",
+      class: "config-preset config-preset--custom" + (isCustom ? " is-selected" : ""),
+      "aria-pressed": isCustom ? "true" : "false",
+      onclick: handleCustomStart
+    },
+      h("span", { class: "config-preset-top" },
+        h("span", { class: "config-option-badge", text: "С нуля" }),
+        h("span", { class: "config-preset-check", "aria-hidden": "true", text: isCustom ? "✓" : "→" })
+      ),
+      h("span", { class: "config-preset-name", text: "Своя сборка" }),
+      h("span", { class: "config-preset-scenario", text: "Любые задачи и бюджет" }),
+      h("span", {
+        class: "config-preset-tagline",
+        text: "Выберите корпус, процессор, плату, видеокарту, память, накопители, охлаждение и блок питания по шагам — конфигуратор оставит только совместимые варианты."
+      })
+    ));
+
+    els.stepContent.appendChild(grid);
+    els.stepContent.appendChild(h("p", { class: "config-presets-note" },
+      h("strong", { text: "В конфигураторе нет цен. " }),
+      "Стоимость готовой сборки или своей конфигурации подскажем после подбора — в каталоге и по заявке."
+    ));
+  }
+
+  function applyPreset(presetId) {
+    const preset = PRESETS.find((item) => item.id === presetId);
+    if (!preset) return;
+    const savedFilters = Object.assign({}, state.filters);
+    const next = presetToState(preset);
+    next.filters = savedFilters;
+    next.step = STEPS.length - 1;
+    state = next;
+    const warnings = autoReset();
+    render();
+    if (warnings.length) {
+      showStatus(warnings.join("; "), true);
+    } else {
+      showStatus(`Сборка «${preset.name}» подставлена: все шаги заполнены, любой комплектующий можно заменить.`, false);
+    }
+    if (els.stepTitle) els.stepTitle.focus();
+  }
+
+  function handleCustomStart() {
+    if (hasSelection() && !window.confirm("Начать свою сборку с нуля? Текущий выбор будет сброшен.")) return;
+    const savedFilters = Object.assign({}, state.filters);
+    state = defaultState();
+    state.filters = savedFilters;
+    state.step = 1;
+    render();
+    showStatus("Своя сборка: начнём с корпуса. Дальше — только совместимые варианты.", false);
+    if (els.stepTitle) els.stepTitle.focus();
   }
 
   // ============================================================
@@ -911,7 +1187,7 @@
       els.stepContent.appendChild(emptyState(
         "Сначала выберите корпус и процессор — от них зависит список чипсетов.",
         !caseItem ? "К выбору корпуса" : "К выбору процессора",
-        () => gotoStep(!caseItem ? 0 : 1)
+        () => gotoStep(!caseItem ? 1 : 2)
       ));
       return;
     }
@@ -925,7 +1201,7 @@
       box.appendChild(h("button", {
         type: "button",
         class: "btn btn--ghost btn--sm",
-        onclick: () => gotoStep(1)
+        onclick: () => gotoStep(2)
       }, "К выбору процессора"));
       els.stepContent.appendChild(box);
       return;
@@ -1090,7 +1366,7 @@
       els.stepContent.appendChild(emptyState(
         "Сначала выберите материнскую плату — тип памяти зависит от неё.",
         "К выбору платы",
-        () => gotoStep(2)
+        () => gotoStep(3)
       ));
       return;
     }
@@ -1159,7 +1435,7 @@
       els.stepContent.appendChild(emptyState(
         "Сначала выберите материнскую плату — от неё зависят слоты M.2 и SATA.",
         "К выбору платы",
-        () => gotoStep(2)
+        () => gotoStep(3)
       ));
       return;
     }
@@ -1294,7 +1570,7 @@
       els.stepContent.appendChild(emptyState(
         "Сначала выберите корпус и процессор — от них зависит совместимость охлаждения.",
         !caseItem ? "К выбору корпуса" : "К выбору процессора",
-        () => gotoStep(!caseItem ? 0 : 1)
+        () => gotoStep(!caseItem ? 1 : 2)
       ));
       return;
     }
@@ -1447,6 +1723,471 @@
   }
 
   // ============================================================
+  // ОЦЕНКИ, ЗАПАС И СРАВНЕНИЕ (БЕЗ ЦЕН)
+  // ============================================================
+
+  function roundTo5(value) {
+    return Math.max(5, Math.round(value / 5) * 5);
+  }
+
+  function fmtRange(range) {
+    return `${range[0]}–${range[1]}`;
+  }
+
+  function fpsRange(value) {
+    return [roundTo5(value * 0.92), roundTo5(value * 1.08)];
+  }
+
+  // Ориентировочные FPS, шум и питание. Цены здесь не считаются.
+  function evaluateBuild(candidate) {
+    return withState(candidate, () => {
+      const cpu = getCpu();
+      const gpu = getGpu();
+      const cooler = getCooler();
+      const psu = getPsu();
+      const caseItem = getCase();
+      const mb = getMb();
+      const ram = getRam();
+      const storages = getStorages();
+      const result = { cpu, gpu, cooler, psu, caseItem, mb, ram, storages, fps: null, noise: null, power: null };
+
+      if (cpu && gpu) {
+        const score = 0.35 * cpu.game + 0.65 * gpu.perf;
+        const coef = Math.min(1.15, Math.max(0.85, cpu.game / 100));
+        const fps1440 = 15 + 0.5 * gpu.perf * (0.9 + 0.1 * coef);
+        const fps4k = 10 + 0.27 * gpu.perf;
+        result.fps = {
+          esports: fpsRange(Math.min(850, 160 + 2.2 * score)),
+          aaa1080: fpsRange(Math.min(240, 25 + 0.68 * score)),
+          aaa1440: fpsRange(fps1440),
+          aaa4k: fpsRange(fps4k),
+          aaa1440Mid: fps1440,
+          aaa4kMid: fps4k
+        };
+      }
+
+      if (cpu && gpu && cooler && caseItem) {
+        const required = coolerTdpRequired(cpu.tdp);
+        const margin = cooler.tdp - required;
+        const coolerDb = (cooler.type === "aio" ? 26.5 : 28.5) +
+          11 * Math.min(1.2, required / cooler.tdp) +
+          (margin < 40 ? 2 : 0);
+        const gpuDb = 29.5 + 15 * (gpu.tdp / 575) + (gpu.tdp > 300 ? 2.5 : 0);
+        const raw = Math.max(coolerDb, gpuDb) + 1 +
+          (caseItem.style === "aquarium" ? 0.5 : -0.5) +
+          (psu && psu.efficiency === "Bronze" ? 0.5 : 0);
+        const db = Math.round(raw);
+        const level = db < 35 ? "quiet" : db < 40 ? "moderate" : db < 46 ? "noticeable" : "loud";
+        const label = db < 35 ? "Тихая" : db < 40 ? "Умеренная" : db < 46 ? "Заметная" : "Шумная";
+        result.noise = { db, raw, label, level, coolerDb, gpuDb };
+      }
+
+      if (cpu && gpu && psu) {
+        const load = cpu.tdp + gpu.tdp + 60;
+        const peak = cpu.tdp * 1.1 + gpu.tdp * 1.15 + 60;
+        result.power = {
+          load: Math.round(load),
+          peak: Math.round(peak),
+          watts: psu.watts,
+          loadPct: Math.round((load / psu.watts) * 100),
+          headroomPct: Math.round(((psu.watts - peak) / psu.watts) * 100)
+        };
+      }
+
+      const totalStorage = storages.reduce((sum, item) => sum + item.capacity, 0);
+      const nvmeCount = storages.filter((item) => item.format === "M.2 NVMe").length;
+      const efficiencyBonus = psu
+        ? (psu.efficiency === "Platinum" ? 60 : psu.efficiency === "Gold" ? 40 : psu.efficiency === "Bronze" ? 10 : 0)
+        : 0;
+      result.scores = {
+        cpu: cpu ? cpu.game : null,
+        gpu: gpu ? gpu.perf : null,
+        ram: ram ? ram.capacity * 100 + ram.speed / 10 : null,
+        storage: storages.length ? totalStorage + nvmeCount * 100 : null,
+        cooler: cooler ? cooler.tdp + (cooler.type === "aio" ? 20 : 0) : null,
+        psu: psu ? psu.watts + efficiencyBonus : null,
+        fps1440: result.fps ? result.fps.aaa1440Mid : null,
+        fps4k: result.fps ? result.fps.aaa4kMid : null,
+        power: result.power ? -result.power.load : null,
+        noise: result.noise ? -result.noise.raw : null
+      };
+
+      return result;
+    });
+  }
+
+  // Шкалы запаса для визуальной проверки совместимости.
+  function collectFitRows() {
+    const rows = [];
+    const caseItem = getCase();
+    const mb = getMb();
+    const gpu = getGpu();
+    const cooler = getCooler();
+    if (!caseItem) return rows;
+
+    if (gpu) {
+      const margin = caseItem.maxGpu - gpu.length;
+      rows.push({
+        kind: "bar",
+        label: "Видеокарта",
+        value: `${gpu.length} / ${caseItem.maxGpu} мм`,
+        detail: margin >= 0 ? `запас ${margin} мм` : `не помещается: длиннее лимита на ${Math.abs(margin)} мм`,
+        pct: (gpu.length / caseItem.maxGpu) * 100,
+        state: margin < 0 ? "is-bad" : margin < 25 ? "is-close" : "is-ok"
+      });
+    }
+
+    if (cooler) {
+      if (cooler.type === "tower") {
+        const margin = caseItem.maxCooler - cooler.height;
+        rows.push({
+          kind: "bar",
+          label: "Кулер",
+          value: `${cooler.height} / ${caseItem.maxCooler} мм`,
+          detail: margin >= 0 ? `запас по высоте ${margin} мм` : `выше лимита корпуса на ${Math.abs(margin)} мм`,
+          pct: (cooler.height / caseItem.maxCooler) * 100,
+          state: margin < 0 ? "is-bad" : margin < 15 ? "is-close" : "is-ok"
+        });
+      } else {
+        const supported = caseItem.radiators.includes(cooler.radiator);
+        const maxRad = Math.max.apply(null, caseItem.radiators);
+        rows.push({
+          kind: "radiators",
+          label: "СЖО",
+          value: `радиатор ${cooler.radiator} мм`,
+          detail: supported
+            ? `корпус поддерживает: ${caseItem.radiators.join(" / ")} мм`
+            : `корпус не поддерживает радиатор ${cooler.radiator} мм`,
+          tokens: caseItem.radiators.map((rad) => `${rad}`),
+          active: `${cooler.radiator}`,
+          pct: (cooler.radiator / maxRad) * 100,
+          state: supported ? "is-ok" : "is-bad"
+        });
+      }
+    }
+
+    if (mb) {
+      const fits = caseItem.formFactors.includes(mb.formFactor);
+      rows.push({
+        kind: "tokens",
+        label: "Плата",
+        value: `${mb.vendor} ${mb.chipset} · ${mb.formFactor}`,
+        detail: fits ? "форм-фактор платы подходит корпусу" : "форм-фактор платы не подходит корпусу",
+        tokens: caseItem.formFactors,
+        active: fits ? mb.formFactor : null,
+        state: fits ? "is-ok" : "is-bad"
+      });
+
+      const counts = storageCounts();
+      rows.push({
+        kind: "slots",
+        label: "Накопители",
+        slots: [
+          { label: "M.2", used: counts.m2, max: mb.m2 },
+          { label: "SATA", used: counts.sata, max: mb.sata },
+          { label: "Корзины HDD", used: counts.hdd, max: caseItem.hddBays }
+        ]
+      });
+    }
+
+    if (cooler && mb) {
+      if (cooler.argb) {
+        rows.push({
+          kind: "tokens",
+          label: "ARGB",
+          value: mb.argbHeader ? "Управление с платы" : "Контроллер из комплекта",
+          detail: mb.argbHeader
+            ? "на плате есть ARGB-разъём — подсветкой можно управлять с неё"
+            : "на плате нет ARGB-разъёма — подсветка управляется контроллером из комплекта кулера",
+          tokens: ["Плата", "Контроллер кулера"],
+          active: mb.argbHeader ? "Плата" : "Контроллер кулера",
+          state: mb.argbHeader ? "is-ok" : "is-close"
+        });
+      } else {
+        rows.push({
+          kind: "tokens",
+          label: "ARGB",
+          value: "Не требуется",
+          detail: "кулер без ARGB-подсветки",
+          tokens: ["Без подсветки"],
+          active: null,
+          state: "is-ok"
+        });
+      }
+    }
+
+    return rows;
+  }
+
+  function renderFitBlock() {
+    const rows = collectFitRows();
+    if (!rows.length) return null;
+
+    const block = h("div", { class: "config-fit" },
+      h("h3", { class: "config-block-title", text: "Совместимость и запас" })
+    );
+
+    for (const row of rows) {
+      const rowEl = h("div", { class: "config-fit-row " + (row.state || "") });
+      rowEl.appendChild(h("div", { class: "config-fit-head" },
+        h("span", { class: "config-fit-name", text: row.label }),
+        row.value ? h("span", { class: "config-fit-value", text: row.value }) : null
+      ));
+      if (row.detail) rowEl.appendChild(h("span", { class: "config-fit-detail", text: row.detail }));
+
+      if (row.kind === "bar") {
+        const pct = Math.max(3, Math.min(100, row.pct));
+        rowEl.appendChild(h("div", { class: "config-fit-bar", "aria-hidden": "true" },
+          h("span", { style: `width:${pct.toFixed(0)}%` })
+        ));
+      } else if (row.kind === "radiators") {
+        const wrap = h("div", { class: "config-fit-tokens", role: "list" });
+        for (const token of row.tokens) {
+          const on = token === row.active;
+          wrap.appendChild(h("span", {
+            class: "config-fit-token" + (on ? (row.state === "is-bad" ? " is-off" : " is-on") : ""),
+            role: "listitem",
+            text: `${token} мм${on ? " ✓" : ""}`
+          }));
+        }
+        rowEl.appendChild(wrap);
+      } else if (row.kind === "tokens") {
+        const wrap = h("div", { class: "config-fit-tokens", role: "list" });
+        for (const token of row.tokens) {
+          wrap.appendChild(h("span", {
+            class: "config-fit-token" + (token === row.active ? " is-on" : ""),
+            role: "listitem",
+            text: token
+          }));
+        }
+        rowEl.appendChild(wrap);
+      } else if (row.kind === "slots") {
+        const slots = h("div", { class: "config-fit-slots" });
+        for (const slot of row.slots) {
+          const ok = slot.used <= slot.max;
+          const pct = slot.max > 0 ? Math.min(100, (slot.used / slot.max) * 100) : 0;
+          const full = ok && slot.max > 0 && slot.used === slot.max;
+          slots.appendChild(h("div", {
+            class: "config-fit-slot" + (ok ? (full ? " is-full" : "") : " is-bad")
+          },
+            h("span", { class: "config-fit-slot-label", text: `${slot.label} ${slot.used}/${slot.max}` }),
+            h("div", { class: "config-fit-slot-bar" },
+              h("span", { style: `width:${Math.max(ok ? 0 : 100, pct).toFixed(0)}%` })
+            )
+          ));
+        }
+        rowEl.appendChild(slots);
+      }
+
+      block.appendChild(rowEl);
+    }
+
+    return block;
+  }
+
+  function estimateCard(kicker, value, sub, variant, extraClass) {
+    const card = h("div", {
+      class: "config-estimate-card" +
+        (variant ? ` config-estimate-card--${variant}` : "") +
+        (extraClass ? ` ${extraClass}` : "")
+    });
+    card.appendChild(h("span", { class: "config-estimate-kicker", text: kicker }));
+    card.appendChild(h("strong", { class: "config-estimate-value", text: value }));
+    if (sub) card.appendChild(h("span", { class: "config-estimate-sub", text: sub }));
+    return card;
+  }
+
+  function renderEstimatesBlock(evaluation) {
+    const ev = evaluation || evaluateBuild(state);
+    const block = h("div", { class: "config-estimates" },
+      h("h3", { class: "config-block-title", text: "Оценка сборки" })
+    );
+    const grid = h("div", { class: "config-estimate-grid" });
+
+    if (ev.fps) {
+      grid.appendChild(estimateCard("FPS · 1080p · AAA", fmtRange(ev.fps.aaa1080), `Киберспорт: ${fmtRange(ev.fps.esports)} FPS`, "fps"));
+      grid.appendChild(estimateCard("FPS · 1440p · AAA", fmtRange(ev.fps.aaa1440), "высокие / ультра, без апскейлинга", "fps"));
+      grid.appendChild(estimateCard("FPS · 4K · AAA", fmtRange(ev.fps.aaa4k), "высокие / ультра, без апскейлинга", "fps"));
+    } else {
+      grid.appendChild(estimateCard("FPS", "—", "Выберите процессор и видеокарту", "fps", "is-missing"));
+    }
+
+    if (ev.noise) {
+      grid.appendChild(estimateCard("Шум под нагрузкой", `${ev.noise.db} дБ`, `${ev.noise.label} · ориентир`, "noise", `is-${ev.noise.level}`));
+    } else {
+      grid.appendChild(estimateCard("Шум под нагрузкой", "—", "Нужны процессор, видеокарта, корпус и охлаждение", "noise", "is-missing"));
+    }
+
+    if (ev.power) {
+      grid.appendChild(estimateCard("Питание", `Нагрузка ~${ev.power.load} Вт`, `Пик ~${ev.power.peak} Вт · загрузка БП ${ev.power.loadPct}% · запас ${ev.power.headroomPct}%`, "power"));
+    } else {
+      grid.appendChild(estimateCard("Питание", "—", "Нужны процессор, видеокарта и блок питания", "power", "is-missing"));
+    }
+
+    block.appendChild(grid);
+    block.appendChild(h("p", {
+      class: "config-estimates-note",
+      text: "FPS — ориентир для AAA-игр на высоких/ультра настройках без апскейлинга; шум и питание — под нагрузкой. Реальные значения зависят от игр и сборки."
+    }));
+    return block;
+  }
+
+  function presetSimilarity(candidate, preset) {
+    const picks = preset.picks;
+    let score = 0;
+    if (candidate.caseId === picks.caseId) score++;
+    if (candidate.cpuId === picks.cpuId) score++;
+    if (candidate.mbChipset === picks.mb.chipset) score++;
+    if (candidate.mbVendor === picks.mb.vendor) score++;
+    if (candidate.mbFormFactor === picks.mb.formFactor) score++;
+    if (candidate.gpuId === picks.gpuId) score++;
+    if (candidate.ramId === picks.ramId) score++;
+    if (candidate.storageIds.length === picks.storageIds.length &&
+      picks.storageIds.every((id) => candidate.storageIds.includes(id))) score++;
+    if (candidate.coolerId === picks.coolerId) score++;
+    if (candidate.psuId === picks.psuId) score++;
+    return score;
+  }
+
+  function nearestPreset(candidate) {
+    let best = PRESETS[0];
+    let bestScore = -1;
+    for (const preset of PRESETS) {
+      if (stateMatchesPreset(candidate, preset)) return preset;
+      const score = presetSimilarity(candidate, preset);
+      if (score > bestScore) {
+        bestScore = score;
+        best = preset;
+      }
+    }
+    return best;
+  }
+
+  function compareLabelTexts(ev) {
+    return {
+      cpu: ev.cpu ? ev.cpu.name : "—",
+      gpu: ev.gpu ? `${ev.gpu.name} · ${ev.gpu.vram} ГБ` : "—",
+      ram: ev.ram ? `${ev.ram.capacity} ГБ ${ev.ram.type}-${ev.ram.speed}` : "—",
+      storage: ev.storages.length ? ev.storages.map(formatStorageShort).join(" + ") : "—",
+      cooler: ev.cooler
+        ? (ev.cooler.type === "aio" ? `${ev.cooler.model} · СЖО ${ev.cooler.radiator} мм` : `${ev.cooler.model} · башня`)
+        : "—",
+      psu: ev.psu ? `${ev.psu.brand} ${ev.psu.series} · ${ev.psu.watts} Вт ${ev.psu.efficiency}` : "—",
+      fps1440: ev.fps ? `${fmtRange(ev.fps.aaa1440)} FPS` : "—",
+      fps4k: ev.fps ? `${fmtRange(ev.fps.aaa4k)} FPS` : "—",
+      power: ev.power ? `${ev.power.load} Вт · пик ${ev.power.peak} Вт` : "—",
+      noise: ev.noise ? `${ev.noise.db} дБ · ${ev.noise.label}` : "—"
+    };
+  }
+
+  function buildCompareTable(mineEval, theirEval, preset) {
+    const mineText = compareLabelTexts(mineEval);
+    const theirText = compareLabelTexts(theirEval);
+    const rows = [
+      { key: "cpu", label: "Процессор" },
+      { key: "gpu", label: "Видеокарта" },
+      { key: "ram", label: "Память" },
+      { key: "storage", label: "Накопители" },
+      { key: "cooler", label: "Охлаждение" },
+      { key: "psu", label: "Блок питания" },
+      { key: "fps1440", label: "FPS в 1440p (AAA)" },
+      { key: "fps4k", label: "FPS в 4K (AAA)" },
+      { key: "power", label: "Потребление" },
+      { key: "noise", label: "Шум" }
+    ];
+
+    const table = h("table", { class: "config-compare-table" });
+    table.appendChild(h("thead", null, h("tr", null,
+      h("th", { scope: "col", text: "Параметр" }),
+      h("th", { scope: "col", text: "Ваша сборка" }),
+      h("th", { scope: "col", text: preset.name })
+    )));
+
+    const tbody = h("tbody");
+    for (const row of rows) {
+      const a = mineEval.scores[row.key];
+      const b = theirEval.scores[row.key];
+      let mineClass = "";
+      let theirClass = "";
+      if (a != null && b != null && Math.abs(a - b) > 0.001) {
+        if (a > b) {
+          mineClass = " is-better";
+          theirClass = " is-worse";
+        } else {
+          mineClass = " is-worse";
+          theirClass = " is-better";
+        }
+      }
+      tbody.appendChild(h("tr", null,
+        h("th", { scope: "row", text: row.label }),
+        h("td", { class: "config-compare-cell" + mineClass, text: mineText[row.key] }),
+        h("td", { class: "config-compare-cell" + theirClass, text: theirText[row.key] })
+      ));
+    }
+    table.appendChild(tbody);
+    return h("div", { class: "config-compare-table-wrap" }, table);
+  }
+
+  function renderCompareBlock() {
+    const block = h("div", { class: "config-compare" },
+      h("h3", { class: "config-block-title", text: "Сравнение с готовой сборкой" })
+    );
+
+    if (!hasSelection()) {
+      block.appendChild(h("p", {
+        class: "config-compare-note",
+        text: "Выберите комплектующие — здесь появится сравнение вашей сборки с готовыми сборками PC review."
+      }));
+      return block;
+    }
+
+    const exactPreset = activePreset(state);
+    const fallback = exactPreset || nearestPreset(state);
+    const targetId = state.comparePreset && PRESETS.some((preset) => preset.id === state.comparePreset)
+      ? state.comparePreset
+      : fallback.id;
+    const preset = PRESETS.find((item) => item.id === targetId);
+
+    const chips = h("div", {
+      class: "config-compare-chips",
+      role: "group",
+      "aria-label": "Сравнить с готовой сборкой"
+    });
+    for (const item of PRESETS) {
+      const active = item.id === targetId;
+      chips.appendChild(h("button", {
+        type: "button",
+        class: "config-compare-chip" + (active ? " is-active" : ""),
+        "aria-pressed": active ? "true" : "false",
+        onclick: () => {
+          state.comparePreset = item.id;
+          render();
+          const nextActive = els.stepContent.querySelector(".config-compare-chip.is-active");
+          if (nextActive) nextActive.focus();
+        }
+      }, item.name));
+    }
+    block.appendChild(chips);
+
+    if (exactPreset && exactPreset.id === preset.id) {
+      block.appendChild(h("p", { class: "config-compare-same" },
+        h("strong", { text: `Ваша сборка совпадает с готовой сборкой «${preset.name}». ` }),
+        "Замените любой комплектующий или выберите другую сборку в списке выше, чтобы увидеть разницу."
+      ));
+      return block;
+    }
+
+    const mineEval = evaluateBuild(state);
+    const theirEval = evaluateBuild(presetToState(preset));
+    block.appendChild(buildCompareTable(mineEval, theirEval, preset));
+    block.appendChild(h("p", {
+      class: "config-compare-note",
+      text: "Зелёным отмечено, что лучше в вашей сборке, красным — где вы уступаете пресету. FPS, шум и питание — ориентировочные оценки."
+    }));
+    return block;
+  }
+
+  // ============================================================
   // ШАГ 9. ИТОГ
   // ============================================================
 
@@ -1507,6 +2248,13 @@
       ));
     }
     els.stepContent.appendChild(checklist);
+
+    const fit = renderFitBlock();
+    if (fit) els.stepContent.appendChild(fit);
+
+    const evaluation = evaluateBuild(state);
+    els.stepContent.appendChild(renderEstimatesBlock(evaluation));
+    els.stepContent.appendChild(renderCompareBlock());
 
     const pre = h("pre", { class: "config-preview" });
     pre.textContent = buildConfigText();
@@ -1578,14 +2326,14 @@
 
   function missingComponents() {
     const missing = [];
-    if (!state.caseId) missing.push({ label: "Корпус", step: 0 });
-    if (!state.cpuId) missing.push({ label: "Процессор", step: 1 });
-    if (!getMb()) missing.push({ label: "Материнская плата", step: 2 });
-    if (!state.gpuId) missing.push({ label: "Видеокарта", step: 3 });
-    if (!state.ramId) missing.push({ label: "Память", step: 4 });
-    if (!state.storageIds.length) missing.push({ label: "Накопители", step: 5 });
-    if (!state.coolerId) missing.push({ label: "Охлаждение", step: 6 });
-    if (!state.psuId) missing.push({ label: "Блок питания", step: 7 });
+    if (!state.caseId) missing.push({ label: "Корпус", step: 1 });
+    if (!state.cpuId) missing.push({ label: "Процессор", step: 2 });
+    if (!getMb()) missing.push({ label: "Материнская плата", step: 3 });
+    if (!state.gpuId) missing.push({ label: "Видеокарта", step: 4 });
+    if (!state.ramId) missing.push({ label: "Память", step: 5 });
+    if (!state.storageIds.length) missing.push({ label: "Накопители", step: 6 });
+    if (!state.coolerId) missing.push({ label: "Охлаждение", step: 7 });
+    if (!state.psuId) missing.push({ label: "Блок питания", step: 8 });
     return missing;
   }
 
@@ -1594,14 +2342,14 @@
     els.summaryBody.textContent = "";
 
     const rows = [
-      { key: "case", label: "Корпус", step: 0 },
-      { key: "cpu", label: "Процессор", step: 1 },
-      { key: "motherboard", label: "Материнская плата", step: 2 },
-      { key: "gpu", label: "Видеокарта", step: 3 },
-      { key: "ram", label: "Память", step: 4 },
-      { key: "storage", label: "Накопители", step: 5 },
-      { key: "cooler", label: "Охлаждение", step: 6 },
-      { key: "psu", label: "Блок питания", step: 7 }
+      { key: "case", label: "Корпус", step: 1 },
+      { key: "cpu", label: "Процессор", step: 2 },
+      { key: "motherboard", label: "Материнская плата", step: 3 },
+      { key: "gpu", label: "Видеокарта", step: 4 },
+      { key: "ram", label: "Память", step: 5 },
+      { key: "storage", label: "Накопители", step: 6 },
+      { key: "cooler", label: "Охлаждение", step: 7 },
+      { key: "psu", label: "Блок питания", step: 8 }
     ];
 
     for (const row of rows) {
@@ -1655,9 +2403,17 @@
     }
 
     const recommended = recommendedPsu();
-    els.summaryBody.appendChild(h("div", null,
+    const panelEvaluation = evaluateBuild(state);
+    const badges = h("div", { class: "config-summary-badges" },
       h("span", { class: "config-summary-badge", text: `Рекомендуемый БП: ${recommended} Вт` })
-    ));
+    );
+    if (panelEvaluation.power) {
+      badges.appendChild(h("span", {
+        class: "config-summary-badge config-summary-badge--soft",
+        text: `Нагрузка ~${panelEvaluation.power.load} Вт · пик ~${panelEvaluation.power.peak} Вт`
+      }));
+    }
+    els.summaryBody.appendChild(badges);
 
     const warnings = collectWarnings();
     if (warnings.length) {
@@ -1816,6 +2572,66 @@
   }
 
   // ============================================================
+  // ССЫЛКА НА СБОРКУ (?s=base64url)
+  // ============================================================
+
+  function encodeShare(candidate) {
+    const source = candidate || state;
+    const payload = {
+      v: 2,
+      caseId: source.caseId,
+      cpuId: source.cpuId,
+      mbChipset: source.mbChipset,
+      mbVendor: source.mbVendor,
+      mbFormFactor: source.mbFormFactor,
+      gpuId: source.gpuId,
+      ramId: source.ramId,
+      storageIds: source.storageIds.slice(),
+      coolerId: source.coolerId,
+      psuId: source.psuId
+    };
+    const bytes = new TextEncoder().encode(JSON.stringify(payload));
+    let binary = "";
+    for (const byte of bytes) binary += String.fromCharCode(byte);
+    return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function decodeShare(token) {
+    try {
+      let base64 = token.replace(/-/g, "+").replace(/_/g, "/");
+      while (base64.length % 4) base64 += "=";
+      const binary = atob(base64);
+      const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+      const parsed = JSON.parse(new TextDecoder().decode(bytes));
+      return parsed && typeof parsed === "object" ? parsed : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function buildShareUrl() {
+    const url = new URL(window.location.href);
+    url.search = `?s=${encodeShare(state)}`;
+    url.hash = "";
+    return url.toString();
+  }
+
+  async function handleShare() {
+    if (!hasSelection()) {
+      showStatus("Сначала выберите готовую сборку или хотя бы один комплектующий — тогда появится ссылка.", true);
+      return;
+    }
+    const link = buildShareUrl();
+    const copied = await copyWithFallback(link);
+    if (copied) {
+      flashButton(els.shareBtn, "Ссылка скопирована");
+      showStatus("Ссылка на сборку скопирована. Её можно отправить другу или открыть на другом устройстве.", false);
+    } else {
+      showStatus(`Не удалось скопировать ссылку автоматически: ${link}`, true);
+    }
+  }
+
+  // ============================================================
   // СОХРАНЕНИЕ ЧЕРНОВИКА
   // ============================================================
 
@@ -1844,23 +2660,7 @@
     }
   }
 
-  function restore() {
-    let raw;
-    try {
-      raw = localStorage.getItem(STORAGE_KEY);
-    } catch (error) {
-      return { restored: false, warnings: [] };
-    }
-    if (!raw) return { restored: false, warnings: [] };
-
-    let parsed;
-    try {
-      parsed = JSON.parse(raw);
-    } catch (error) {
-      return { restored: false, warnings: [] };
-    }
-    if (!parsed || typeof parsed !== "object") return { restored: false, warnings: [] };
-
+  function buildRestoredState(parsed) {
     const warnings = [];
     const next = defaultState();
     const savedStep = Number(parsed.step);
@@ -1918,6 +2718,37 @@
       }
     }
 
+    if (parsed.comparePreset && PRESETS.some((preset) => preset.id === parsed.comparePreset)) {
+      next.comparePreset = parsed.comparePreset;
+    }
+
+    return { next, warnings };
+  }
+
+  function restore() {
+    let raw;
+    try {
+      raw = localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+      return { restored: false, warnings: [] };
+    }
+    if (!raw) return { restored: false, warnings: [] };
+
+    let parsed;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (error) {
+      return { restored: false, warnings: [] };
+    }
+    if (!parsed || typeof parsed !== "object") return { restored: false, warnings: [] };
+
+    const built = buildRestoredState(parsed);
+    const next = built.next;
+    // Черновики старого образца (без шага «Старт») сдвигаем на шаг вперёд.
+    if (parsed.v !== 2) {
+      next.step = Math.min(STEPS.length - 1, next.step + 1);
+    }
+
     state = next;
     const autoWarnings = autoReset();
 
@@ -1926,7 +2757,25 @@
       state.step = first >= 0 ? first : 0;
     }
 
-    return { restored: hasSelection(), warnings: warnings.concat(autoWarnings) };
+    return { restored: hasSelection(), warnings: built.warnings.concat(autoWarnings) };
+  }
+
+  function applySharedToken(token) {
+    const parsed = decodeShare(token);
+    if (!parsed) return { ok: false };
+    const built = buildRestoredState(parsed);
+    state = built.next;
+    const autoWarnings = autoReset();
+
+    const complete = missingComponents().length === 0;
+    if (complete) {
+      state.step = STEPS.length - 1;
+    } else {
+      const first = firstIncompleteStep();
+      state.step = first >= 0 ? first : 0;
+    }
+    persist();
+    return { ok: true, complete, warnings: built.warnings.concat(autoWarnings) };
   }
 
   function resetAll() {
@@ -2083,26 +2932,72 @@
   // ИНИЦИАЛИЗАЦИЯ
   // ============================================================
 
+  function readShareToken() {
+    try {
+      return new URLSearchParams(window.location.search).get("s");
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function clearShareParam() {
+    try {
+      window.history.replaceState(null, "", window.location.pathname + window.location.hash);
+    } catch (error) {
+      /* History API недоступен — не критично. */
+    }
+  }
+
   function init() {
     initRefs();
     if (!els.stepContent) return;
 
-    const restored = restore();
+    const shareToken = readShareToken();
+    let loaded = null;
+
+    if (shareToken) {
+      const shared = applySharedToken(shareToken);
+      clearShareParam();
+      if (shared.ok) loaded = shared;
+    }
+
+    if (!loaded) {
+      const restored = restore();
+      if (restored.restored) {
+        loaded = { ok: true, complete: false, warnings: restored.warnings, draft: true };
+      }
+    }
+
     render();
 
-    if (restored.restored) {
-      const restoreWarnings = Array.from(new Set(restored.warnings));
-      if (restoreWarnings.length) {
-        showStatus(`Черновик восстановлен. ${restoreWarnings.join("; ")}`, true);
+    if (loaded) {
+      const warningList = Array.from(new Set(loaded.warnings));
+      if (loaded.draft) {
+        showStatus(
+          warningList.length
+            ? `Черновик восстановлен. ${warningList.join("; ")}`
+            : "Черновик восстановлен. Можно продолжить сборку.",
+          warningList.length > 0
+        );
       } else {
-        showStatus("Черновик восстановлен. Можно продолжить сборку.", false);
+        showStatus(
+          warningList.length
+            ? `Сборка загружена по ссылке. ${warningList.join("; ")}`
+            : (loaded.complete
+              ? "Сборка загружена по ссылке. Проверьте итог или измените любой комплектующий."
+              : "Сборка загружена по ссылке. Осталось выбрать недостающие комплектующие."),
+          warningList.length > 0
+        );
       }
+    } else if (shareToken) {
+      showStatus("Ссылка на сборку повреждена или устарела — выберите готовую сборку или начните с нуля.", true);
     }
 
     els.prevBtn.addEventListener("click", handlePrev);
     els.nextBtn.addEventListener("click", handleNext);
     els.resetBtn.addEventListener("click", resetAll);
     els.copyBtn.addEventListener("click", handleCopy);
+    if (els.shareBtn) els.shareBtn.addEventListener("click", handleShare);
     els.sendBtn.addEventListener("click", handleSend);
 
     if (els.modal) {
