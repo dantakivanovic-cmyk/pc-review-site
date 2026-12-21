@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "brand": {
     "name": "PC review",
     "tagline": "Собираем ПК, которые не хочется выключать",
@@ -26,39 +26,63 @@
       "tagline": "Киберспорт и популярные игры на высоких настройках",
       "price": 139000,
       "price_label": "139 000 ₽",
-      "scenario": "1080p · высокие · 100+ FPS",
+      "scenario": "1080p · высокие · ≈ 80–95 FPS",
       "image": "assets/pc-starter.JPG",
       "url": "https://pc-review.ru/katalog.html#starter",
       "order_url": "https://pc-review.ru/kontakti.html?build=starter#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 5 5600 · 6/12"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5060 · 8 ГБ"},
+        {"label": "Материнская плата", "value": "ASUS B550 · mATX"},
         {"label": "Память", "value": "16 ГБ DDR4 · 3200 МГц"},
-        {"label": "Накопитель", "value": "512 ГБ NVMe M.2"},
-        {"label": "Блок питания", "value": "650 Вт · Bronze"},
-        {"label": "Охлаждение", "value": "Башня · 4 трубки"},
-        {"label": "Корпус", "value": "mATX на выбор"}
+        {"label": "Накопитель", "value": "500 ГБ NVMe · Kingston NV3"},
+        {"label": "Блок питания", "value": "650 Вт Bronze · Cougar VTE X2"},
+        {"label": "Охлаждение", "value": "Башня Deepcool AK400"},
+        {"label": "Корпус", "value": "Deepcool CH370 · mATX"}
+      ]
+    },
+    {
+      "id": "gamer",
+      "name": "Gamer",
+      "badge": "1440p · старт",
+      "tagline": "Уверенные 1440p на высоких: 16 ГБ видеопамяти и запас на апгрейд",
+      "price": 219000,
+      "price_label": "219 000 ₽",
+      "scenario": "1440p · высокие · ≈ 70–85 FPS",
+      "image": "assets/pc-gamer-tall.jpg",
+      "url": "https://pc-review.ru/katalog.html#gamer",
+      "order_url": "https://pc-review.ru/kontakti.html?build=gamer#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 5 7500F · 6/12"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5060 Ti · 16 ГБ"},
+        {"label": "Материнская плата", "value": "MSI B650 · ATX"},
+        {"label": "Память", "value": "32 ГБ DDR5 · 6000 МГц"},
+        {"label": "Накопитель", "value": "1 ТБ NVMe · WD Black SN850X"},
+        {"label": "Блок питания", "value": "650 Вт Gold · Cougar GEX 650"},
+        {"label": "Охлаждение", "value": "Башня Deepcool AG400 ARGB"},
+        {"label": "Корпус", "value": "Deepcool CH560 Digital · ATX"}
       ]
     },
     {
       "id": "gamer-pro",
       "name": "Gamer Pro",
       "badge": "Хит · 1440p",
-      "tagline": "Баланс для 1440p: высокие настройки и стабильные 120+ FPS",
+      "tagline": "Баланс для 1440p: высокие настройки и стабильные 90+ FPS",
       "price": 299000,
       "price_label": "299 000 ₽",
-      "scenario": "1440p · высокие · 120+ FPS",
+      "scenario": "1440p · высокие · ≈ 85–100 FPS",
       "image": "assets/pc-pro.JPG",
       "url": "https://pc-review.ru/katalog.html#gamer-pro",
       "order_url": "https://pc-review.ru/kontakti.html?build=gamer-pro#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 5 7500F · 6/12"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5070 · 12 ГБ"},
+        {"label": "Материнская плата", "value": "MSI B650 · ATX"},
         {"label": "Память", "value": "32 ГБ DDR5 · 6000 МГц"},
-        {"label": "Накопитель", "value": "1 ТБ NVMe Gen4"},
-        {"label": "Блок питания", "value": "750 Вт · Gold"},
-        {"label": "Охлаждение", "value": "СЖО 240 мм"},
-        {"label": "Корпус", "value": "ATX с продувом"}
+        {"label": "Накопитель", "value": "1 ТБ NVMe · Samsung 990 Pro"},
+        {"label": "Блок питания", "value": "750 Вт Gold · Cougar GEX 750"},
+        {"label": "Охлаждение", "value": "СЖО 240 мм · Deepcool LE520"},
+        {"label": "Корпус", "value": "Lian Li Lancool 216 · ATX"}
       ]
     },
     {
@@ -68,18 +92,41 @@
       "tagline": "4K на ультра или 1440p на 240 Гц — без компромиссов",
       "price": 559000,
       "price_label": "559 000 ₽",
-      "scenario": "4K · ультра · 100+ FPS",
+      "scenario": "4K · ультра · ≈ 70–80 FPS",
       "image": "assets/pc-ultimate.JPG",
       "url": "https://pc-review.ru/katalog.html#ultimate",
       "order_url": "https://pc-review.ru/kontakti.html?build=ultimate#form",
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 7 9800X3D · 8/16"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5080 · 16 ГБ"},
+        {"label": "Материнская плата", "value": "ASUS X870 · ATX"},
         {"label": "Память", "value": "48 ГБ DDR5 · 6000 МГц"},
-        {"label": "Накопитель", "value": "2 ТБ NVMe Gen4"},
-        {"label": "Блок питания", "value": "1000 Вт · Platinum"},
-        {"label": "Охлаждение", "value": "СЖО 360 мм"},
-        {"label": "Корпус", "value": "Full-Tower / панорама"}
+        {"label": "Накопитель", "value": "2 ТБ NVMe · Samsung 990 Pro"},
+        {"label": "Блок питания", "value": "1000 Вт Platinum · Cougar GEX X2"},
+        {"label": "Охлаждение", "value": "СЖО 360 мм · Arctic LF3"},
+        {"label": "Корпус", "value": "Lian Li O11 Dynamic XL"}
+      ]
+    },
+    {
+      "id": "titan",
+      "name": "Titan",
+      "badge": "Максимум · 4K",
+      "tagline": "RTX 5090 и X3D-процессор: 4K на ультра с трассировкой лучей",
+      "price": 1219000,
+      "price_label": "1 219 000 ₽",
+      "scenario": "4K · ультра · ≈ 90–105 FPS",
+      "image": "assets/pc-titan-tall.jpg",
+      "url": "https://pc-review.ru/katalog.html#titan",
+      "order_url": "https://pc-review.ru/kontakti.html?build=titan#form",
+      "specs": [
+        {"label": "Процессор", "value": "AMD Ryzen 7 9800X3D · 8/16"},
+        {"label": "Видеокарта", "value": "NVIDIA RTX 5090 · 32 ГБ"},
+        {"label": "Материнская плата", "value": "ASUS X870 · ATX"},
+        {"label": "Память", "value": "64 ГБ DDR5 · 5600 МГц"},
+        {"label": "Накопитель", "value": "2 ТБ NVMe Gen5 · Samsung 9100 Pro"},
+        {"label": "Блок питания", "value": "1200 Вт Gold · Deepcool PX-G"},
+        {"label": "Охлаждение", "value": "СЖО 360 мм A-RGB · Arctic LF3"},
+        {"label": "Корпус", "value": "Corsair 7000D Airflow"}
       ]
     },
     {
@@ -96,11 +143,12 @@
       "specs": [
         {"label": "Процессор", "value": "AMD Ryzen 9 7900X · 12/24"},
         {"label": "Видеокарта", "value": "NVIDIA RTX 5070 Ti · 16 ГБ"},
+        {"label": "Материнская плата", "value": "ASUS X870 · ATX"},
         {"label": "Память", "value": "64 ГБ DDR5 · 5600 МГц"},
-        {"label": "Накопитель", "value": "2 ТБ NVMe Gen4 + 2 ТБ HDD"},
-        {"label": "Блок питания", "value": "850 Вт · Gold"},
-        {"label": "Охлаждение", "value": "СЖО 280 мм"},
-        {"label": "Корпус", "value": "ATX с шумоизоляцией"}
+        {"label": "Накопитель", "value": "2 ТБ NVMe 990 Pro + 2 ТБ HDD"},
+        {"label": "Блок питания", "value": "850 Вт Gold · Cougar GEX 850"},
+        {"label": "Охлаждение", "value": "СЖО 280 мм · Arctic LF3"},
+        {"label": "Корпус", "value": "Fractal Design North · ATX"}
       ]
     }
   ]

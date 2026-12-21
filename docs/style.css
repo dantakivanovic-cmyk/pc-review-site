@@ -1778,6 +1778,15 @@ textarea {
     #0a0b0e;
 }
 
+.build-media--creator {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(420px 260px at 70% 20%, rgba(155, 140, 255, 0.22), transparent 65%),
+    radial-gradient(420px 260px at 20% 90%, rgba(212, 255, 79, 0.14), transparent 65%),
+    #0a0b0e;
+}
+
 .creator-visual {
   position: relative;
   z-index: 1;
@@ -2496,13 +2505,13 @@ a.contact-card:hover {
     grid-template-columns: 1fr 1fr;
   }
 
-  .build-grid > .build-card:last-child {
+  .build-grid > .build-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: 1fr 1fr;
   }
 
-  .build-grid > .build-card:last-child .build-media {
+  .build-grid > .build-card:last-child:nth-child(odd) .build-media {
     height: 100%;
     min-height: 280px;
     aspect-ratio: auto;
@@ -2561,12 +2570,12 @@ a.contact-card:hover {
     grid-template-columns: 1fr;
   }
 
-  .build-grid > .build-card:last-child {
+  .build-grid > .build-card:last-child:nth-child(odd) {
     grid-column: auto;
     display: flex;
   }
 
-  .build-grid > .build-card:last-child .build-media {
+  .build-grid > .build-card:last-child:nth-child(odd) .build-media {
     height: auto;
     min-height: 0;
     aspect-ratio: 1 / 0.92;
